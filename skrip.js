@@ -33,9 +33,16 @@
   };
   const urut = [...R].sort((a, b) => utama.has(a.join('-')) - utama.has(b.join('-')));
   const erd = document.getElementById('erd');
-  erd.innerHTML = `<svg viewBox="-48 0 1012 716" role="img" aria-label="Diagram 19 tabel database antrean, berpusat di tabel booking">` +
+  /* di HP: hanya lima tabel inti, supaya terbaca tanpa digeser */
+  const ringkas = () => {
+    const D = { pasien: [0, 0], dokter_poli: [190, 0], booking: [95, 98], antrean: [0, 252], notifikasi_wa: [190, 252] }, l = 160;
+    const g = Object.entries(D).map(([n, [x, y]]) => `<g class="${n === 'booking' ? 'inti' : ''}"><rect x="${x}" y="${y}" width="${l}" height="${tinggi(n)}" rx="5"/><text class="nm" x="${x + 12}" y="${y + 24}">${n}</text>${T[n].slice(2).map((s, i) => `<text class="kl" x="${x + 12}" y="${y + 45 + i * 19}">${s}</text>`).join('')}</g>`).join('');
+    const p = ['M80 40L130 120', 'M270 40L220 120', 'M130 210L80 270', 'M220 210L270 270'].map(d => `<path class="utama" d="${d}"/>`).join('');
+    return `<svg class="ringkas" viewBox="0 0 350 350" role="img" aria-label="Lima tabel inti: pasien, dokter_poli, booking, antrean, notifikasi_wa">${p}${g}</svg>`;
+  };
+  erd.innerHTML = `<svg class="lengkap" viewBox="-48 0 1012 716" role="img" aria-label="Diagram 19 tabel database antrean, berpusat di tabel booking">` +
     urut.map(r => `<path data-r="${r.join(' ')}" class="${utama.has(r.join('-')) ? 'utama' : ''}" d="${garis(r)}"/>`).join('') +
-    Object.entries(T).map(([n, [x, y, ...k]]) => `<g data-t="${n}" class="${n === 'booking' ? 'inti' : ''}"><rect x="${x}" y="${y}" width="${L}" height="${tinggi(n)}" rx="5"/><text class="nm" x="${x + 12}" y="${y + 24}">${n}</text>${k.map((s, i) => `<text class="kl" x="${x + 12}" y="${y + 45 + i * 19}">${s}</text>`).join('')}</g>`).join('') + '</svg>';
+    Object.entries(T).map(([n, [x, y, ...k]]) => `<g data-t="${n}" class="${n === 'booking' ? 'inti' : ''}"><rect x="${x}" y="${y}" width="${L}" height="${tinggi(n)}" rx="5"/><text class="nm" x="${x + 12}" y="${y + 24}">${n}</text>${k.map((s, i) => `<text class="kl" x="${x + 12}" y="${y + 45 + i * 19}">${s}</text>`).join('')}</g>`).join('') + '</svg>' + ringkas();
   const gb = erd.firstChild;
   const sorot = n => {
     gb.classList.toggle('pilih', !!n);
@@ -97,6 +104,7 @@
   $('.putar').forEach(t => t.addEventListener('click', () => {
     const k = t.parentElement, v = k.querySelector('video');
     $('.klip video').forEach(x => x !== v && x.pause());
+    if (matchMedia('(max-width:860px)').matches) { document.querySelectorAll('.klip.main').forEach(x => { if (x !== k) { x.classList.remove('main'); x.querySelector('video').controls = false; } }); requestAnimationFrame(() => k.scrollIntoView({ block: 'center', behavior: 'smooth' })); }
     k.classList.add('main'); v.controls = true; v.play().catch(() => {}); v.focus({ preventScroll: true });
   }));
   document.addEventListener('play', e => $('.klip video').forEach(x => x !== e.target && e.target.closest('.klip') && x.pause()), true);
@@ -175,7 +183,7 @@
   class Gerak {
   constructor() {
     const c = s => document.querySelector(s);
-    this.kepala = kepala; this.muka = c('.muka'); this.ikut = c('.ikut'); this.jarum = c('.jarum');
+    this.kepala = kepala; this.muka = c('.muka'); this.ikut = c('.ikut'); this.jarum = c('.jarum'); this.jarum2 = c('.dua .jarum');
     this.lembar = lembar; this.no = Object.fromEntries(lembar.map((l, i) => [l.id, i]));
     this.kartu = c('#xpand .layar'); this.kirim = c('#xpand-2 .geser>.hp:last-child');
   }
@@ -185,20 +193,18 @@
     const t = (id, pilih, m, k) => { const l = this.no[id]; this.lembar[l].querySelectorAll(pilih).forEach((el, i) => daftar.push({ el, l, m: m && m(i), k: k && k(i) })); };
     if (hp) {
       Object.keys(this.no).forEach((id, l) => {
-        t(id, '.intip', (i) => ({ x: g(i) * 9, r: g(i) * 7 }));
-        t(id, '.layar.p:not(.gulir)', (i) => ({ x: g(i + l) * 12, r: g(i + l) * 8 }), (i) => ({ r: g(i + l) * -4, y: -1 }));
-        t(id, '.hp-tunggal', () => ({ ry: 75, x: 5 }), () => ({ ry: -45 }));
-        t(id, '.geser>*', (i) => ({ ry: 55, s: .86, r: g(i) * 3 }));
-        t(id, 'li', (i) => ({ x: -5 - i * 2.2 }));
+        t(id, '.intip', (i) => ({ y: 1.5, r: g(i) * 2 }));
+        t(id, '.layar.p', (i) => ({ y: 2, r: g(i + l) * 2.5 }));
+        t(id, '.hp-tunggal', () => ({ ry: 40 }));
+        t(id, '.geser>*', (i) => ({ ry: 25, s: .94 }));
+        t(id, 'li', (i) => ({ y: .9 }));
       });
-      t('neyra-2', '.gulir', () => ({ x: 20 }));
       t('konten', '.panggung>.p:nth-child(2)', () => ({ c: 1 }));
-      t('konten-2', '.panggung>.p:nth-child(2)', () => ({ x: -18 }));
-      t('konten-3', '.panggung>.p:nth-child(2)', () => ({ x: 14, r: 7 }));
-      t('konten-4', '.logo-premiere', () => ({ r: -270, x: 14 }));
-      t('konten-4', '.gulir', () => ({ x: 20 }));
+      t('konten-2', '.panggung>.p:nth-child(2)', () => ({ y: 2 }));
+      t('konten-3', '.panggung>.p:nth-child(2)', () => ({ y: 2, r: 2 }));
+      t('konten-4', '.logo-premiere', () => ({ r: -180 }));
       t('tentang', '.potret', () => ({ s: 1.3 }), () => ({ s: 1.15 }));
-      t('kontak', '.baris', (i) => ({ x: g(i) * 14 }));
+      t('kontak', '.baris', (i) => ({ x: g(i) * 5 }));
       t('kontak', '.tanda', () => ({ c: 1, r: -14 }));
       return daftar;
     }
@@ -248,13 +254,13 @@
     this.kecil = matchMedia('(max-width:860px)').matches;
     r.dataset.gerak = this.kecil ? 'hp' : 'laptop';
     this.gerakan = this.koreografi(this.kecil);
-    this.tabel = [...r.querySelectorAll('.erd g')].map((g, i) => {
+    this.tabel = [...r.querySelectorAll(this.kecil ? '.erd .ringkas g' : '.erd .lengkap g')].map((g, i) => {
       const k = g.querySelector('rect'), n = (a) => +k.getAttribute(a);
-      const dx = n('x') + n('width') / 2 - 611, dy = n('y') + n('height') / 2 - 262, j = Math.hypot(dx, dy) || 1;
+      const dx = n('x') + n('width') / 2 - (this.kecil ? 175 : 611), dy = n('y') + n('height') / 2 - (this.kecil ? 165 : 262), j = Math.hypot(dx, dy) || 1;
       const inti = g.classList.contains('inti');
       return { g, x: inti ? 0 : dx / j * (260 + i % 4 * 70), y: inti ? 0 : dy / j * (220 + i % 3 * 80), r: inti ? -360 : (i % 2 ? 1 : -1) * (35 + i % 5 * 18), s: inti ? 1.1 : 0 };
     });
-    this.kabel = [...r.querySelectorAll('.erd path')];
+    this.kabel = [...r.querySelectorAll(this.kecil ? '.erd .ringkas path' : '.erd .lengkap path')];
     this.kabel.forEach((p) => p.setAttribute('pathLength', 1));
     this.ukurGerak();
     this.s = scrollY; this.gambar();
@@ -368,7 +374,7 @@
 
     /* Jarum Premiere berjalan di atas linimasa */
     const nl = this.no['konten-4'], jl = kc ? (s + V * .55 - this.jarumY) / (V * .5) : (.34 - masuk[nl]) / .8;
-    this.jarum.style.left = `${11.75 + 83.99 * jepit(jl)}%`;
+    const kj = `${11.75 + 83.99 * jepit(jl)}%`; this.jarum.style.left = kj; if (this.jarum2) this.jarum2.style.left = kj;
   }
 
   pakai(el, v, p, kuat, sibuk) {
