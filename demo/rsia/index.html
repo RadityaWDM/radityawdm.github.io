@@ -1,0 +1,1133 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Prototipe booking dokter dan antrean RSIA Pasutri Bogor. Semua data contoh.">
+<meta name="theme-color" content="#16211f">
+<title>RSIA Pasutri Bogor</title>
+<!-- Font Figtree (lisensi OFL) ditanam agar halaman tampil sama tanpa internet -->
+<style>@font-face{font-family:Figtree;font-weight:300 900;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2")}</style>
+<style>
+:root{
+  --bg:#faf9f6;--card:#fff;--sunk:#f1f0eb;--tint:#dcebe7;--tint2:#edf5f2;
+  --ink:#16211f;--ink2:#4a5654;--ink3:#636e6c;--line:rgba(22,33,31,.1);--line2:rgba(22,33,31,.2);
+  --teal:#0b6e69;--teal-d:#085450;
+  --ok:#1b7a4b;--warn:#8a5608;--warn-s:#f8eed9;--bad:#b3261e;--bad-s:#f9e6e3;
+  --r-s:8px;--r:10px;--r-l:16px;--ease:cubic-bezier(.22,1,.36,1);
+  --strip:40px;--head:64px
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 Figtree,system-ui,'Segoe UI',sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,dl,dd,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+h1{font-size:32px;line-height:1.15;font-weight:500;letter-spacing:-.01em;outline:0}
+h2{font-size:22px;line-height:1.25;font-weight:500}
+h3{font-size:16px;line-height:1.4;font-weight:600}
+b,strong{font-weight:600}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:inherit}
+a{color:inherit;text-decoration:none}
+img{display:block}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+[tabindex="-1"]:focus-visible{outline:0}
+.i{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.mut{color:var(--ink3)}.sec{color:var(--ink2)}.sm{font-size:14px;line-height:20px}.xs{font-size:13px;line-height:20px}
+.nw{white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.a{color:var(--teal);font-weight:500;text-decoration:underline;text-decoration-color:rgba(11,110,105,.3);text-underline-offset:4px;transition:text-decoration-color .15s var(--ease)}
+.a:hover{text-decoration-color:currentColor}
+
+/* pita prototipe */
+.strip{background:var(--ink);color:#c5cfcc;font-size:13px;height:var(--strip)}
+.strip>div{height:100%;display:flex;align-items:center;gap:24px;padding:0 32px}
+.strip p{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.roles{display:flex;gap:20px;height:100%}
+.roles a{display:flex;align-items:center;border-bottom:2px solid transparent;border-top:2px solid transparent;color:#a9b5b2;transition:color .15s var(--ease)}
+.roles a:hover{color:#fff}
+.roles a[aria-current]{color:#fff;border-bottom-color:#6fc3b8}
+.strip button{color:#a9b5b2;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.25)}
+.strip button:hover{color:#fff}
+.strip :focus-visible{outline-color:#fff}
+
+/* tombol */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border-radius:var(--r);background:var(--teal);color:#fff;font-weight:500;font-size:15px;white-space:nowrap;border:1px solid transparent;transition:background-color .15s var(--ease),border-color .15s var(--ease),transform .12s var(--ease)}
+.btn:hover{background:var(--teal-d)}
+.btn:active{transform:scale(.98)}
+.btn.lg{height:48px;padding:0 20px;font-size:16px}
+.btn.sm{height:32px;padding:0 12px;font-size:14px;border-radius:var(--r-s)}
+.btn.alt{background:var(--card);color:var(--ink);border-color:var(--line2)}
+.btn.alt:hover{background:var(--sunk)}
+.btn.bad{background:var(--bad)}.btn.bad:hover{background:#8f1d17}
+.btn[disabled]{background:var(--sunk);color:var(--ink3);cursor:not-allowed;transform:none}
+.btn.full{width:100%}
+.lnk{color:var(--ink2);font-weight:500;font-size:14px;display:inline-flex;align-items:center;gap:8px;min-height:32px;transition:color .15s var(--ease)}
+.lnk:hover{color:var(--ink)}
+.lnk.bad{color:var(--bad)}.lnk.bad:hover{color:#8f1d17}
+
+/* kepala situs pasien */
+.site{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.site .wrap{height:var(--head);display:flex;align-items:center;gap:32px}
+.logo{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:600;white-space:nowrap}
+.logo svg{width:28px;height:28px;color:var(--teal);flex:none}
+.site nav{display:flex;gap:24px;flex:1;height:100%}
+.site nav a{display:flex;align-items:center;color:var(--ink2);border-top:2px solid transparent;border-bottom:2px solid transparent;transition:color .15s var(--ease)}
+.site nav a:hover{color:var(--ink)}
+.site nav a[aria-current]{color:var(--ink);border-bottom-color:var(--teal)}
+.site .lnk{font-size:15px}
+.tabs{display:none}
+
+/* halaman */
+.page{padding-top:48px;padding-bottom:96px}
+.ph{margin-bottom:32px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.ph p{color:var(--ink2);margin-top:8px;max-width:600px}
+.foot{border-top:1px solid var(--line);padding:40px 0 48px;color:var(--ink2);font-size:14px}
+.foot .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px 48px}
+.foot h3{font-size:14px;color:var(--ink);margin-bottom:8px}
+.foot li{margin-bottom:4px}
+.foot li a:hover,.foot li button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.foot .src{grid-column:1/-1;color:var(--ink3);font-size:13px;border-top:1px solid var(--line);padding-top:20px}
+
+/* foto dokter */
+.foto{border-radius:50%;background:var(--tint);overflow:hidden;flex:none;width:56px;height:56px}
+.foto img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}
+.foto.s{width:40px;height:40px}.foto.l{width:72px;height:72px}
+
+/* karcis antrean */
+.karcis{filter:drop-shadow(0 1px 1px rgba(22,33,31,.08)) drop-shadow(0 12px 24px rgba(22,33,31,.1));width:100%;max-width:340px}
+.k1,.k2{padding:20px 24px;--m1:radial-gradient(circle 9px at 0 var(--y),#0000 96%,#000);--m2:radial-gradient(circle 9px at 100% var(--y),#0000 96%,#000);-webkit-mask:var(--m1) 0 0/51% 100% no-repeat,var(--m2) 100% 0/51% 100% no-repeat;mask:var(--m1) 0 0/51% 100% no-repeat,var(--m2) 100% 0/51% 100% no-repeat}
+.k1{--y:100%;background:var(--teal);color:#fff;border-radius:14px 14px 0 0;position:relative}
+.k2{--y:0%;background:var(--card);border-radius:0 0 14px 14px}
+.k1::after{content:"";position:absolute;left:18px;right:18px;bottom:0;border-bottom:2px dotted rgba(255,255,255,.5)}
+.k1 .kt{display:flex;justify-content:space-between;gap:12px;font-size:13px;line-height:20px;color:#cfe5e1}
+.k1 .kn{font-size:72px;line-height:1;font-weight:500;letter-spacing:-.02em;margin:12px 0 8px;white-space:nowrap}
+.k1 .kn i{font-style:normal;color:#5fa39d}
+.k1 .kp{font-size:16px;font-weight:500;line-height:24px}
+.k1 .kd{font-size:14px;line-height:20px;color:#cfe5e1}
+.k2 dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:14px;line-height:20px}
+.k2 dt{color:var(--ink3)}.k2 dd{text-align:right;font-weight:500;white-space:nowrap}
+.k2 .big{font-size:17px;line-height:20px}
+.k2 .kosong{display:inline-block;width:72px;height:1px;background:var(--line2);vertical-align:middle}
+.k2 .kf{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;line-height:20px;color:var(--ink2)}
+
+/* beranda */
+.hero{background:var(--tint);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;height:clamp(520px,calc(100vh - 232px),640px)}
+.hero-t{align-self:center;padding-bottom:16px}
+.hero h1{font-size:clamp(40px,4.4vw,56px);line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+.hero p{font-size:18px;line-height:28px;color:#37504c;margin:20px 0 32px;max-width:440px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero-v{position:relative}
+.hero-v{display:grid;place-items:center}
+.hero-v .karcis{width:min(380px,100%)}
+.hero-v .karcis .k1 .kn{font-size:92px}
+.blok{padding-top:80px}.blok:last-child{padding-bottom:96px}
+.duo{display:grid;grid-template-columns:300px minmax(0,1fr);gap:64px}
+.duo>div:first-child p{color:var(--ink2);margin-top:12px}
+.cari{position:relative}
+.cari .i{position:absolute;left:14px;top:13px;color:var(--ink3);pointer-events:none}
+.cari input{padding-left:42px!important}
+.kepala{display:grid;grid-template-columns:56px minmax(0,1.5fr) minmax(0,.8fr) minmax(0,1fr) 52px;gap:20px;font-size:13px;line-height:20px;color:var(--ink3);padding-bottom:8px}
+.baris{border-top:1px solid var(--line)}
+.baris>li{border-bottom:1px solid var(--line)}
+.poli{display:grid;grid-template-columns:minmax(0,1.4fr) 96px minmax(0,1fr) 18px;gap:16px;align-items:center;width:100%;min-height:64px;padding:12px 0;transition:color .15s var(--ease)}
+.poli b{font-size:17px;font-weight:500}
+.poli .i{color:var(--ink3);transition:transform .18s var(--ease),color .18s var(--ease)}
+.milik{display:grid;grid-template-columns:88px minmax(0,1fr) auto 18px;gap:16px;align-items:center;padding:16px 0;transition:color .15s var(--ease)}
+.milik>b{font-size:20px;font-weight:500}.milik .i{color:var(--ink3)}.milik:hover{color:var(--teal)}
+.tt.lebih{-webkit-mask:linear-gradient(90deg,#000 calc(100% - 48px),#0000);mask:linear-gradient(90deg,#000 calc(100% - 48px),#0000)}
+.poli:hover{color:var(--teal)}.poli:hover .i{transform:translateX(4px);color:var(--teal)}
+
+/* baris dokter */
+.dr{display:grid;grid-template-columns:72px minmax(0,1.5fr) minmax(0,1fr) auto;gap:20px;align-items:center;padding:16px 0}
+.dr .n{font-size:17px;font-weight:500;line-height:24px}
+.dr .r{font-size:14px;line-height:20px;color:var(--ink2)}
+.dr .r b{color:var(--ink);font-weight:500}
+.grup{margin-top:40px}.grup:first-child{margin-top:0}
+.grup h2{font-size:17px;margin-bottom:12px}
+.live{display:grid;grid-template-columns:56px minmax(0,1.5fr) minmax(0,.8fr) minmax(0,1fr) 52px;gap:20px;align-items:center;padding:16px 0}
+@media(min-width:641px){.live.pub{grid-template-columns:56px minmax(0,1.5fr) minmax(0,.8fr) minmax(0,1.4fr)}}
+.live .no{font-size:28px;line-height:32px;font-weight:500}
+.live .no.kosong{color:var(--ink3);font-size:15px;line-height:24px;font-weight:400}
+
+/* tab teks */
+.tt{display:flex;gap:24px;overflow-x:auto;border-bottom:1px solid var(--line);scrollbar-width:none;margin-bottom:32px}
+.tt::-webkit-scrollbar{display:none}
+.tt button{flex:none;height:44px;color:var(--ink2);border-bottom:2px solid transparent;transition:color .15s var(--ease)}
+.tt button:hover{color:var(--ink)}
+.tt button[aria-pressed=true]{color:var(--ink);font-weight:500;border-bottom-color:var(--teal)}
+.tt button:focus-visible{outline-offset:-2px}
+
+/* formulir */
+.f{margin-bottom:20px;min-width:0}
+.f label,.lbl{display:block;font-size:14px;line-height:20px;font-weight:500;margin-bottom:8px}
+.inp{width:100%;height:44px;padding:0 14px;border:1px solid var(--line2);border-radius:var(--r);background:var(--card);transition:border-color .15s var(--ease)}
+textarea.inp{height:auto;padding:12px 14px;resize:vertical;line-height:24px;display:block}
+select.inp{appearance:none;padding-right:40px;background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23636e6c' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E") no-repeat right 12px center}
+.inp:hover{border-color:var(--ink3)}
+.inp:focus{outline:2px solid var(--teal);outline-offset:-1px;border-color:var(--teal)}
+.inp::placeholder{color:#8b9593}
+.inp[aria-invalid=true]{border-color:var(--bad)}
+.inp.s{height:36px;border-radius:var(--r-s);font-size:14px}
+.err{color:var(--bad);font-size:13px;line-height:20px;margin-top:4px}
+.bantu{color:var(--ink3);font-size:13px;line-height:20px;margin-top:4px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+.fs{border:0;margin:0 0 12px;padding:0 0 12px;min-width:0}
+.fs+.fs{border-top:1px solid var(--line);padding-top:28px}
+.fs legend,.fs .leg{font-size:17px;font-weight:500;line-height:24px;margin-bottom:16px;padding:0;float:left;width:100%}
+.fs legend+*{clear:both}
+.ops{display:flex;flex-wrap:wrap;gap:4px 28px;margin-bottom:20px}
+.op{display:flex;gap:10px;align-items:center;min-height:36px;cursor:pointer}
+.op input,.cek input{appearance:none;width:20px;height:20px;margin:0;border:1px solid var(--line2);background:var(--card);flex:none;cursor:pointer;transition:border-color .15s var(--ease)}
+.op input{border-radius:50%}.op input:checked{border:6px solid var(--teal)}
+.cek{display:flex;gap:12px;font-size:14px;line-height:20px;color:var(--ink2);cursor:pointer}
+.cek input{border-radius:5px}
+.cek input:checked{background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4.500 9.500 3 3 6-6.500'/%3E%3C/svg%3E") center no-repeat;border-color:var(--teal)}
+.ket{display:flex;gap:12px;padding:12px 16px;border-radius:var(--r);font-size:14px;line-height:20px;background:var(--tint2);color:#17403c}
+.ket .i{margin-top:1px}
+.ket.w{background:var(--warn-s);color:#5f3b05}
+.ket.b{background:var(--bad-s);color:#7d1a14}
+
+/* booking */
+.langkah{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:40px}
+.langkah li>*{display:block;width:100%;border-top:3px solid var(--line);padding-top:8px;font-size:14px;line-height:20px;color:var(--ink3)}
+.langkah .done>*{border-color:var(--teal);color:var(--ink2)}
+.langkah button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.langkah .on>*{border-color:var(--teal);color:var(--ink);font-weight:500}
+.bk{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:72px;align-items:start}
+.bk aside{position:sticky;top:calc(var(--head) + 32px)}
+.bk h1{font-size:28px}
+.bk .ph{margin-bottom:24px}
+.tgl{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -8px 32px;padding:2px 0}
+.tgl::-webkit-scrollbar{display:none}
+.tgl button{flex:1 0 68px;max-width:92px;padding:12px 0;border-radius:var(--r);text-align:center;color:var(--ink2);font-size:13px;line-height:20px;transition:background-color .15s var(--ease)}
+.tgl b{display:block;font-size:24px;line-height:32px;font-weight:500;color:var(--ink)}
+.tgl button:hover{background:var(--sunk)}
+.tgl button[aria-pressed=true]{background:var(--teal);color:#cfe5e1}.tgl button[aria-pressed=true] b{color:#fff}
+.jam{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:0 12px}
+.jam button{height:52px;padding:0 12px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;font-size:17px;font-weight:500;transition:background-color .15s var(--ease);border-radius:0}
+.jam small{font-size:13px;font-weight:400;color:var(--ink3)}
+.jam button:not([disabled]):hover{background:var(--sunk)}
+.jam button[aria-pressed=true]{background:var(--teal)!important;color:#fff;border-radius:var(--r-s);border-color:transparent}
+.jam button[aria-pressed=true] small{color:#cfe5e1}
+.jam button[disabled]{color:var(--ink3);cursor:not-allowed;font-weight:400}
+.aksi{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:40px;padding-top:20px;border-top:1px solid var(--line)}
+.aksi .ringkas{display:none}
+.tinjau{border-top:1px solid var(--line);margin-bottom:28px}
+.tinjau>div{display:grid;grid-template-columns:140px minmax(0,1fr) auto;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tinjau dt{color:var(--ink3)}
+.tinjau dd p{color:var(--ink2);font-size:14px}
+.tinjau dd b{font-weight:500}
+
+/* selesai + status */
+.jadi{display:grid;grid-template-columns:360px minmax(0,1fr);gap:72px;align-items:start}
+.jadi .karcis{max-width:none}
+.jadi .k1 .kn{font-size:88px}
+.urut li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.urut li:last-child{border-bottom:1px solid var(--line)}
+.urut li>b{font-weight:500}
+details.wa summary{cursor:pointer;color:var(--teal);font-weight:500;padding:8px 0}
+.gel{background:#e3f4d7;border-radius:4px 14px 14px 14px;padding:12px 16px;font-size:14px;line-height:20px;white-space:pre-line;max-width:400px;color:#1d2b17}
+.posisi{font-size:28px;line-height:36px;font-weight:500;text-wrap:balance}
+.jalur{display:flex;margin:32px 0}
+.jalur li{flex:1;border-top:3px solid var(--line);padding-top:12px;font-size:14px;line-height:20px;color:var(--ink3);margin-right:4px}
+.jalur .done{border-color:var(--teal);color:var(--ink2)}
+.jalur .cur{border-color:var(--teal);color:var(--ink);font-weight:600}
+.sempit{max-width:720px}
+
+/* status titik */
+.st{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;font-size:14px}
+.st::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c,#aab3b1);flex:none}
+.st.go{--c:var(--teal);font-weight:500}.st.ok{--c:var(--ok)}.st.wa{--c:#d08a1d}.st.no{--c:var(--bad)}.st.new{--c:var(--ink)}
+
+/* aplikasi staf */
+.app{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:calc(100vh - var(--strip));background:linear-gradient(90deg,var(--sunk) 247px,#dddcd8 247px,#dddcd8 248px,transparent 248px)}
+.side{padding:20px 12px;position:sticky;top:0;height:calc(100vh - var(--strip));display:flex;flex-direction:column}
+.side .logo{padding:0 12px;margin-bottom:28px;font-size:16px}
+.side nav a{display:flex;align-items:center;gap:10px;height:36px;padding:0 12px;border-radius:var(--r-s);color:var(--ink2);margin-bottom:4px;transition:background-color .15s var(--ease),color .15s var(--ease)}
+.side nav a span{flex:1}.side nav a em{font-style:normal;font-size:13px;color:var(--ink3)}
+.side nav a:hover{background:rgba(22,33,31,.05);color:var(--ink)}
+.side nav a[aria-current]{background:var(--card);color:var(--ink);font-weight:500;box-shadow:0 1px 2px rgba(22,33,31,.06)}
+.side nav a[aria-current] .i{color:var(--teal)}
+.side .bawah{margin-top:auto;padding:16px 12px 0;border-top:1px solid var(--line);font-size:14px;line-height:20px}
+.isi{padding:32px 32px 80px;max-width:1440px;width:100%}
+.isi .ph{margin-bottom:24px;align-items:center}
+.isi h1{font-size:28px}
+.isi h2{font-size:18px}
+.angka{display:flex;gap:12px 32px;flex-wrap:wrap;color:var(--ink2);margin-bottom:24px;font-size:15px}
+.angka b{color:var(--ink);font-weight:600}
+.kerja{display:grid;grid-template-columns:300px minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);overflow:hidden}
+.kerja>nav{border-right:1px solid var(--line);padding:8px}
+.dk{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px;border-radius:var(--r-s);width:100%;min-height:56px;transition:background-color .15s var(--ease)}
+.dk:hover{background:var(--bg)}
+.dk[aria-current]{background:var(--tint2)}
+.dk b{display:block;font-weight:500;font-size:14px;line-height:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dk small{display:block;font-size:13px;line-height:16px;color:var(--ink3)}
+.dk .no{font-weight:600;font-size:15px;text-align:right}
+.dk .late{color:var(--warn)}
+.ruang{padding:24px;min-width:0}
+.rh{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.rh .sm{color:var(--ink2)}
+.kini{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 32px;align-items:center;background:var(--tint);border-radius:var(--r-l);padding:24px;margin:20px 0 28px}
+.kini .no{font-size:64px;line-height:1;font-weight:500;letter-spacing:-.02em;color:var(--teal-d);white-space:nowrap}
+.kini .no.off{color:#7fa39e}
+.kini .who b{display:block;font-size:18px;line-height:24px;font-weight:500}
+.kini .who{font-size:14px;line-height:20px;color:#37504c}
+.kini .do{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.kini .btn.alt{background:transparent;border-color:rgba(11,84,80,.3)}
+.kini .btn.alt:hover{background:rgba(255,255,255,.5)}
+.sub{display:flex;align-items:baseline;gap:8px;font-size:14px;font-weight:600;margin:24px 0 4px}
+.sub em{font-style:normal;font-weight:400;color:var(--ink3)}
+.tb{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
+.tb th{font-weight:500;color:var(--ink3);text-align:left;font-size:13px;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+.tb td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:middle;height:52px}
+.tb tr:last-child td{border-bottom:0}
+.tb small{display:block;font-size:13px;color:var(--ink3)}
+.tb .q{font-weight:600;font-size:15px;white-space:nowrap}
+.tb .r{text-align:right;padding-right:0}
+.tb .do{display:flex;gap:16px;justify-content:flex-end;align-items:center}
+.tb .next td{background:linear-gradient(var(--bg),var(--bg))}
+.tb b{font-weight:500}
+@media(min-width:641px){.tbk{table-layout:fixed}}
+.lembar{background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);padding:8px 24px}
+.gulir{overflow-x:auto}
+.alat{display:flex;gap:12px;margin-bottom:16px;flex-wrap:wrap;align-items:center}
+.alat .cari{flex:1;min-width:220px;max-width:420px}
+.alat select{width:auto;min-width:160px}
+.alat .inp{height:40px}.alat .cari .i{top:11px}
+.hari td,.hari th{text-align:center}.hari td:first-child,.hari th:first-child{text-align:left}
+.tg{width:36px;height:36px;border-radius:50%;display:inline-grid;place-items:center;color:var(--ink3);transition:background-color .15s var(--ease)}
+.tg:hover{background:var(--sunk)}
+.tg[aria-pressed=true]{background:var(--teal);color:#fff}
+.tg[aria-pressed=true]:hover{background:var(--teal-d)}
+.kosongan{padding:48px 24px;text-align:center;color:var(--ink2)}
+
+/* keluhan */
+.surat{display:grid;grid-template-columns:340px minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);overflow:hidden;min-height:560px}
+.surat>ul{border-right:1px solid var(--line);padding:8px}
+.surat>ul a{display:block;padding:12px;border-radius:var(--r-s);transition:background-color .15s var(--ease)}
+.surat>ul a:hover{background:var(--bg)}
+.surat>ul a[aria-current]{background:var(--tint2)}
+.surat .t{display:flex;justify-content:space-between;gap:8px;font-size:13px;line-height:20px;color:var(--ink3)}
+.surat .p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:20px;margin:4px 0 8px}
+.bacaan{padding:24px 32px 32px;min-width:0}
+.bacaan .psn{font-size:18px;line-height:28px;margin:20px 0 24px;max-width:600px}
+
+/* log */
+.log details{border-bottom:1px solid var(--line)}
+.log details:last-child{border:0}
+.log summary{display:grid;grid-template-columns:56px 180px 140px minmax(0,1fr) 18px;gap:16px;align-items:center;min-height:48px;cursor:pointer;list-style:none;font-size:14px}
+.log summary::-webkit-details-marker{display:none}
+.log summary span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.log summary .i{color:var(--ink3);transition:transform .18s var(--ease)}
+.log details[open] summary .i{transform:rotate(90deg)}
+.log .gel{margin:4px 0 20px 72px}
+
+/* dashboard */
+.stat{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:24px}
+.stat>div{padding:20px 24px;border-left:1px solid var(--line)}
+.stat>div:first-child{border-left:0;padding-left:0}
+.stat dt{font-size:14px;color:var(--ink2)}
+.stat .v{font-size:32px;line-height:40px;font-weight:500;margin:4px 0}
+.stat .v small{line-height:1;font-size:16px;font-weight:400;color:var(--ink2)}
+.stat .d{font-size:13px;line-height:20px;color:var(--ink3)}
+.stat .d.no{color:var(--bad)}
+.dg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.kt2{background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);padding:24px;min-width:0}
+.kt2.w2{grid-column:span 2}
+.kt2>p{color:var(--ink2);font-size:14px;line-height:20px;margin:4px 0 20px}
+.bar{position:relative;display:grid;grid-template-columns:172px minmax(0,1fr);gap:0 16px}
+.bar .lb{height:36px;display:flex;align-items:center;font-size:14px;white-space:nowrap}
+.bar .tr{height:36px;display:flex;align-items:center;gap:8px;position:relative;z-index:1}
+.bar .tr i{display:block;height:20px;border-radius:0 4px 4px 0;background:#b4c9c5;transition:background-color .15s var(--ease)}
+.bar .tr:hover i{background:#96b3ae}
+.bar .top .tr i,.bar .tr.top i{background:var(--teal)}
+.bar .tr b{position:absolute;right:0;font-size:14px;font-weight:500}
+.bar .ax{position:absolute;top:0;bottom:24px;border-left:1px solid var(--line)}
+.bar .ax.tgt{border-left:1px dashed var(--ink3)}
+.bar .ax span{position:absolute;bottom:-24px;left:0;transform:translateX(-50%);font-size:13px;line-height:20px;color:var(--ink3);white-space:nowrap}
+.bar .ax.tgt span{color:var(--ink)}
+.bar .ruangsumbu{position:absolute;left:188px;right:64px;top:0;bottom:0}
+.bar .kaki{height:24px;grid-column:1/-1}
+.kt2.kf2{display:flex;flex-direction:column}.kol{display:flex;align-items:flex-end;gap:6px;flex:1;min-height:180px}
+.kol>div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;font-size:13px;line-height:20px;color:var(--ink3);min-width:0}
+.kol i{width:100%;max-width:28px;border-radius:4px 4px 0 0;background:#b4c9c5;min-height:1px}
+.kol .on i{background:var(--teal)}.kol .on{color:var(--ink)}
+.kol .on b{font-weight:600}
+.kol b{font-weight:400}
+.pk li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:14px;line-height:20px;padding:8px 0}
+.pk li span:last-child:not(:nth-child(2)){grid-column:1/-1}
+.pk .g{grid-column:1/-1;height:4px;border-radius:2px;background:var(--sunk);overflow:hidden}
+.pk .g i{display:block;height:100%;background:#96b3ae;border-radius:2px}
+.pk li:first-child .g i{background:var(--teal)}
+#tip{position:fixed;z-index:60;background:var(--ink);color:#fff;border-radius:var(--r-s);padding:8px 12px;font-size:13px;line-height:20px;pointer-events:none;white-space:pre-line;opacity:0;transition:opacity .12s var(--ease);left:0;top:0}
+#tip.on{opacity:1}
+.mas{display:grid;grid-template-columns:1fr 1fr;gap:16px 48px;padding:20px 0;border-top:1px solid var(--line)}
+.mas p{max-width:560px}.mas p:first-child{color:var(--ink2)}
+.mash{display:grid;grid-template-columns:1fr 1fr;gap:48px;font-size:14px;color:var(--ink3);padding-bottom:12px}
+
+/* layar TV */
+.tv{background:#0a2826;color:#fff;min-height:100vh;display:grid;grid-template-rows:auto 1fr auto}
+.tv header{display:flex;align-items:center;gap:24px;padding:24px 40px}
+.tv header .logo{font-size:22px;flex:1}.tv header .logo svg{color:#7cc7bd}
+.tv .clk{font-size:32px;line-height:40px;font-weight:500}
+.tv header a:last-child{color:#93b5b0;font-size:14px}
+.tvg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;padding:8px 40px 32px;min-height:0}
+.tvp{background:#f6f3ea;color:var(--ink);border-radius:20px;padding:40px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.tvp .l{font-size:22px;line-height:32px;color:var(--ink2)}
+.tvp .no{font-size:clamp(80px,10vw,192px);line-height:1;font-weight:500;letter-spacing:-.03em;margin:16px 0 24px;color:var(--teal-d);white-space:nowrap}
+.tvp .p{font-size:28px;line-height:36px;font-weight:500}
+.tvp .d{font-size:20px;line-height:28px;color:var(--ink2);margin-top:4px}
+.tvl{align-self:center}
+.tvl li,.tvl .hd{display:grid;grid-template-columns:minmax(0,1.5fr) 150px minmax(0,1.1fr);gap:24px;align-items:center;border-top:1px solid rgba(255,255,255,.14);padding:14px 0}
+.tvl .hd{border:0;color:#93b5b0;font-size:16px;padding:0 0 8px}
+.tvl b{display:block;font-size:20px;line-height:28px;font-weight:500}
+.tvl small{font-size:16px;line-height:24px;color:#93b5b0;display:block}
+.tvl .no{font-size:44px;line-height:48px;font-weight:500;white-space:nowrap}
+.tvl .no.off{color:#5f8782;font-size:20px;font-weight:400}
+.tvl .nx{font-size:20px;color:#cfe0dd}
+.tvl .late{color:#f0c67c}
+.tv footer{background:#071e1c;padding:16px 40px;font-size:18px;line-height:28px;color:#cfe0dd}
+
+/* dialog, toast */
+dialog{border:0;border-radius:var(--r-l);padding:28px;width:min(480px,calc(100vw - 32px));color:var(--ink);background:var(--card);box-shadow:0 24px 64px rgba(22,33,31,.2);max-height:calc(100vh - 32px);overflow:auto}
+dialog::backdrop{background:rgba(22,33,31,.45)}
+dialog[open]{animation:naik .2s var(--ease)}
+dialog h2{margin-bottom:8px}
+dialog>form>p,dialog>div>p{color:var(--ink2);margin-bottom:20px}
+.dak{display:flex;justify-content:flex-end;gap:8px;margin-top:24px;flex-wrap:wrap}
+#toast{position:fixed;left:16px;right:16px;margin:0 auto;width:fit-content;bottom:32px;background:var(--ink);color:#fff;border-radius:var(--r);padding:12px 16px;font-size:14px;line-height:20px;display:flex;gap:16px;align-items:center;z-index:50;box-shadow:0 8px 24px rgba(22,33,31,.2)}
+#toast button{color:#8fd6cb;font-weight:500;white-space:nowrap}
+main.masuk{animation:naik .32s var(--ease)}
+@keyframes naik{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------- layar sedang ---------- */
+@media(max-width:1400px){
+  .kini{grid-template-columns:auto minmax(0,1fr)}.kini .do{grid-column:1/-1;justify-content:flex-start;margin-top:8px}
+}
+@media(min-width:961px) and (max-width:1040px){.kini .no{font-size:48px}}
+@media(max-width:1180px){
+  .kerja{grid-template-columns:248px minmax(0,1fr)}
+  .bk{gap:40px;grid-template-columns:minmax(0,1fr) 300px}.jadi{gap:40px;grid-template-columns:320px minmax(0,1fr)}
+  .site nav{gap:20px}.site .wrap{gap:24px}
+  .tbk:not(.semua) :is(th,td):nth-child(4){display:none}
+  .tbk:not(.semua) th:last-child{width:120px!important}.tbk:not(.semua) .do{flex-direction:column;align-items:flex-end;gap:0}
+  .dg{grid-template-columns:1fr 1fr}
+}
+@media(max-width:960px){
+  .wrap{padding:0 20px}.strip>div{padding:0 20px}
+  .site nav,.site .btn{display:none}.site .wrap{justify-content:space-between}
+  .tabs{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);z-index:30;padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+  .tabs a,.tabs button{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 0;font-size:12px;line-height:16px;color:var(--ink3);min-width:0}
+  .tabs .i{width:22px;height:22px}
+  .tabs [aria-current]{color:var(--teal);font-weight:600}
+  body.ada-tab{padding-bottom:64px}#toast{bottom:84px}
+  .hero .wrap{height:auto;grid-template-columns:1fr;gap:0;padding-top:48px}
+  .hero-t{padding-bottom:0}
+  .hero-v{padding:16px 0 48px}
+  .duo{grid-template-columns:1fr;gap:24px}
+  .bk,.jadi{grid-template-columns:minmax(0,1fr);gap:32px}
+  .bk aside{display:none}
+  .jadi .karcis{max-width:400px}
+  .app{display:block;background:none}.side{display:none}
+  .isi{padding:24px 20px 48px}
+  .kerja,.surat{grid-template-columns:1fr}
+  .kerja>nav{border-right:0;border-bottom:1px solid var(--line);display:flex;overflow-x:auto;gap:4px;scrollbar-width:none}
+  .kerja>nav .dk{flex:none;width:224px}
+  .surat>ul{border:0}.surat.buka>ul{display:none}.surat:not(.buka) .bacaan{display:none}
+  .surat{min-height:0}
+  .tvg{grid-template-columns:1fr;gap:32px;padding:8px 20px 32px}.tv header,.tv footer{padding-left:20px;padding-right:20px}
+  .tvp{padding:32px 20px}
+  .foot .wrap{grid-template-columns:1fr 1fr}
+}
+@media(min-width:961px){.hanya-hp{display:none!important}}
+@media(min-width:641px){.hanya-kecil{display:none}}
+@media(max-width:640px){
+  h1{font-size:28px}.page{padding-top:32px;padding-bottom:56px}.blok{padding-top:56px}
+  .strip>div{gap:12px}.strip p{display:none}.roles{flex:1;justify-content:space-between;gap:12px}.strip button{display:none}
+  .hero .wrap{padding-top:36px}.hero h1{font-size:38px}.hero p{font-size:17px;margin:16px 0 24px}
+  .hero .acts .btn{flex:1}
+  .hero-v .k1,.hero-v .k2{padding:16px 20px}.hero-v .karcis .k1 .kn{font-size:72px}
+  .kepala{display:none}.blok:last-child{padding-bottom:56px}
+  .milik{grid-template-columns:64px minmax(0,1fr) 18px;gap:4px 12px}.milik>b{font-size:17px}.milik .st{grid-column:2;grid-row:2}.milik .i{grid-column:3;grid-row:1/3}
+  .poli{grid-template-columns:minmax(0,1fr) 18px;gap:0 12px}.poli>:nth-child(2){display:none}.poli>:nth-child(3){grid-row:2}.poli .i{grid-column:2;grid-row:1/3}
+  .dr{grid-template-columns:56px minmax(0,1fr) auto;gap:4px 16px}.dr .foto{width:56px;height:56px;grid-row:1/3;align-self:start}.dr .r{grid-column:2;grid-row:2}.dr .btn{grid-row:1/3;grid-column:3}
+  .live{grid-template-columns:40px minmax(0,1fr) auto;gap:4px 12px}.live .foto{width:40px;height:40px;align-self:start}.live>:nth-child(4){grid-column:2/-1;grid-row:2}.live>:nth-child(5){display:none}.live .no{text-align:right}
+  .fg{grid-template-columns:1fr}
+  .langkah{gap:4px;margin-bottom:28px}.langkah li>*{font-size:0;padding-top:0;line-height:0;height:12px}
+  .langkah .on>*{font-size:0}
+  .jam{grid-template-columns:repeat(3,1fr);gap:0 8px}.jam button{padding:0 8px;height:56px;flex-direction:column;justify-content:center;gap:0;line-height:20px;font-size:16px}
+  .aksi{position:fixed;left:0;right:0;bottom:0;background:var(--card);margin:0;padding:12px 20px calc(12px + env(safe-area-inset-bottom));z-index:31;gap:12px}
+  .aksi .ringkas{display:block;font-size:13px;line-height:20px;flex:1;min-width:0;color:var(--ink2)}
+  .aksi .ringkas b{display:block;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .aksi .lnk{display:none}
+  body.fokus{padding-bottom:88px}body.fokus .tabs,body.fokus .foot{display:none}
+  .tinjau>div{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}.tinjau dt{grid-column:1;font-size:14px}.tinjau dd{grid-column:1}.tinjau .a{grid-column:2;grid-row:1/3}
+  .urut li{grid-template-columns:1fr;gap:4px}
+  .jalur li{font-size:13px}
+  .jalur li:not(.cur){font-size:0;line-height:0}
+  .jalur li.cur{flex:2.5}
+  .jadi .k1 .kn{font-size:72px}
+  .foot .wrap{grid-template-columns:1fr}
+  .ruang{padding:20px 16px}
+  .kini{padding:20px;gap:8px 20px}.kini .no{font-size:44px}.kini .do .btn{flex:1}
+  .stat{grid-template-columns:1fr 1fr}.stat>div{padding:16px 0 16px 16px}.stat>div:nth-child(odd){border-left:0;padding-left:0}.stat>div:nth-child(n+3){border-top:1px solid var(--line)}
+  .stat .v{font-size:28px}
+  .dg{grid-template-columns:1fr}.kt2.w2{grid-column:auto}.kt2{padding:20px 16px}
+  .bar{grid-template-columns:104px minmax(0,1fr);gap:0 12px}.bar .lb{white-space:normal;line-height:16px;font-size:13px;height:40px}.bar .tr{height:40px}.bar .ruangsumbu{left:116px}
+  .mas,.mash{grid-template-columns:1fr;gap:8px}.mash span+span{display:none}
+  .lembar{padding:4px 16px}
+  .bacaan{padding:20px 16px}
+  .log summary{grid-template-columns:48px minmax(0,1fr) 18px;padding:8px 0}.log summary>:nth-child(3){grid-column:2;grid-row:2;color:var(--ink3)}.log summary>:nth-child(4){display:none}.log summary .i{grid-column:3;grid-row:1}.log .gel{margin-left:0}
+  .tbk thead{display:none}
+  .tbk tr{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:0 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .tbk tr:last-child{border:0}
+  .tbk td{border:0;padding:0;height:auto}
+  .tbk .do{flex-direction:column;align-items:flex-end;gap:4px}
+  .tbk .hp0{display:none}
+  .hari,.tbb{min-width:0!important}.hari thead,.tbb thead{display:none}
+  .hari tr{display:grid;grid-template-columns:repeat(7,1fr);padding:12px 0;border-bottom:1px solid var(--line);gap:8px 0}
+  .hari tr:last-child,.tbb tr:last-child{border:0}
+  .hari td,.tbb td{border:0;padding:0;height:auto}
+  .hari td:first-child{grid-column:1/6}.hari td:last-child{grid-column:6/8;grid-row:1}
+  .hari td[data-h]::before{content:attr(data-h);display:block;font-size:12px;line-height:16px;color:var(--ink3);margin-bottom:4px}
+  .tbb tr{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .tbb td:nth-child(1){grid-column:2/4;grid-row:2;color:var(--ink2)}.tbb td:nth-child(2){grid-column:1;grid-row:1}.tbb td:nth-child(3){grid-column:2;grid-row:1}.tbb td:nth-child(4){grid-column:2/4;grid-row:3;color:var(--ink2)}.tbb td:nth-child(5),.tbb td:nth-child(6){display:none}.tbb td:nth-child(7){grid-column:3;grid-row:1}
+  .log summary{gap:0 12px}
+  .tvl li,.tvl .hd{grid-template-columns:minmax(0,1fr) auto}.tvl li>:nth-child(3){grid-column:1/-1}.tvl .hd span:nth-child(3){display:none}
+  .tvl .no{font-size:32px}.tv header{gap:12px}.tv header .logo{font-size:15px;gap:8px}.tv .clk{font-size:22px}
+  .alat .cari{max-width:none;flex-basis:100%}.alat select{flex:1;min-width:0}
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" hidden></div>
+<div id="tip" aria-hidden="true"></div>
+<noscript>Prototipe ini membutuhkan JavaScript.</noscript>
+
+<!-- Salinan untuk portfolio: nama dokter karangan, foto diganti inisial -->
+<script>const FOTO={"1":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23e3ecd9%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3EHW%3C/text%3E%3C/svg%3E","2":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23dfe5f0%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3ELA%3C/text%3E%3C/svg%3E","3":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23f0e6d8%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3EYM%3C/text%3E%3C/svg%3E","4":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23cfe6e2%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3ENK%3C/text%3E%3C/svg%3E","5":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23e3ecd9%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3EAS%3C/text%3E%3C/svg%3E","6":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23dfe5f0%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3EBP%3C/text%3E%3C/svg%3E","7":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23f0e6d8%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3ETM%3C/text%3E%3C/svg%3E","8":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23cfe6e2%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3ESK%3C/text%3E%3C/svg%3E","9":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23e3ecd9%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3EVP%3C/text%3E%3C/svg%3E","10":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23dfe5f0%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3ECO%3C/text%3E%3C/svg%3E","11":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23f0e6d8%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3EFA%3C/text%3E%3C/svg%3E","12":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23cfe6e2%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3EDP%3C/text%3E%3C/svg%3E","13":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23e3ecd9%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3ERA%3C/text%3E%3C/svg%3E","14":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23dfe5f0%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3ENA%3C/text%3E%3C/svg%3E","15":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22%23f0e6d8%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2251%22%20font-family%3D%22Segoe%20UI%2CArial%2Csans-serif%22%20font-size%3D%2230%22%20font-weight%3D%22500%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d4a45%22%3ELH%3C/text%3E%3C/svg%3E"};</script>
+<script>
+/* ============ IKON ============ */
+const IC={
+ home:'<path d="M3.500 10.500 12 3.500l8.500 7V20a.5.5 0 0 1-.5.5h-5V14H9v6.500H4a.5.5 0 0 1-.5-.5z"/>',
+ cal:'<rect x="3.500" y="5" width="17" height="15.500" rx="2"/><path d="M8 3v4M16 3v4M3.500 10h17"/>',
+ search:'<circle cx="11" cy="11" r="6.500"/><path d="m20 20-4.300-4.300"/>',
+ doc:'<circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c0-3.600 2.900-6 6.500-6s6.500 2.400 6.500 6M18 8v6M15 11h6"/>',
+ tv:'<rect x="2.500" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>',
+ karcis:'<path d="M4 5h16v4.500a2.500 2.500 0 0 0 0 5V19H4v-4.500a2.500 2.500 0 0 0 0-5z"/><path d="M14 5v2M14 11v2M14 17v2"/>',
+ list:'<path d="M9 6h12M9 12h12M9 18h12M3.500 6h1M3.500 12h1M3.500 18h1"/>',
+ clip:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/>',
+ inbox:'<path d="M21.500 13h-6l-1.500 2.500h-4L8.500 13h-6"/><path d="M5.500 5h13l3 8v5a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2v-5z"/>',
+ send:'<path d="m21.500 2.500-7 19-4-8.500-8-3.500z"/><path d="m21.500 2.500-11 10.500"/>',
+ log:'<path d="M4 12a8 8 0 1 0 2.500-5.800L4 8.500M4 4v4.500h4.500M12 8v4.500l3 1.500"/>',
+ chart:'<path d="M4 20V4M4 20h16M8.500 16v-5M13 16V8M17.500 16v-3"/>',
+ phone:'<path d="M21 16.900v2.600a1.800 1.800 0 0 1-2 1.800A17.500 17.500 0 0 1 2.700 5a1.800 1.800 0 0 1 1.800-2h2.700a1.800 1.800 0 0 1 1.800 1.500c.1.900.3 1.700.6 2.500a1.800 1.800 0 0 1-.4 1.900L8 10.100a14 14 0 0 0 5.900 5.900l1.200-1.200a1.800 1.800 0 0 1 1.900-.4c.8.300 1.600.5 2.500.6a1.800 1.800 0 0 1 1.500 1.900z"/>',
+ clock:'<circle cx="12" cy="12" r="8.500"/><path d="M12 7.500V12l3 1.800"/>',
+ check:'<path d="m5 12.500 4.500 4.500L19 7.500"/>',
+ arr:'<path d="m9 6 6 6-6 6"/>',
+ back:'<path d="m15 6-6 6 6 6"/>',
+ info:'<circle cx="12" cy="12" r="8.500"/><path d="M12 16v-4.500M12 8.200v.1"/>',
+ menu:'<path d="M4 7h16M4 12h16M4 17h16"/>',
+ plus:'<path d="M12 5v14M5 12h14"/>',
+ dash:'<path d="M9 12h6"/>',
+ target:'<circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="3.500"/>'
+};
+const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
+const MARK='<svg viewBox="0 0 28 28" aria-hidden="true"><path fill="currentColor" d="M4 3h20a2 2 0 0 1 2 2v5.500a3.500 3.500 0 0 0 0 7V23a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5.500a3.500 3.500 0 0 0 0-7V5a2 2 0 0 1 2-2zm8 5.500v3.500H8.500v4H12v3.500h4V16h3.500v-4H16V8.500z"/></svg>';
+
+/* ============ DATA MASTER ============ */
+// waktu = panjang slot (menit). rujuk = poli spesialis, BPJS perlu rujukan.
+const POLI=[
+ {id:'OBG',nama:'Kebidanan & Kandungan',pre:'A',waktu:20,rujuk:true},
+ {id:'ANK',nama:'Anak',pre:'B',waktu:20,rujuk:true},
+ {id:'UMU',nama:'Dokter Umum',pre:'C',waktu:15},
+ {id:'GIG',nama:'Gigi',pre:'D',waktu:30},
+ {id:'PDL',nama:'Penyakit Dalam',pre:'E',waktu:20,rujuk:true},
+ {id:'LAK',nama:'Laktasi',pre:'F',waktu:30},
+ {id:'REH',nama:'Rehabilitasi Medik',pre:'G',waktu:30,rujuk:true}
+];
+// Nama, jadwal, dan jam: karangan
+const DOK0=[
+ {id:1,nama:'dr. Hasan Wirawan, Sp.OG',poli:'OBG',hari:[1,3,5],jam:['09:00','12:00']},
+ {id:2,nama:'dr. Laras Anindya, Sp.OG',poli:'OBG',hari:[2,4,6],jam:['10:00','13:00']},
+ {id:3,nama:'dr. Yusuf Mahendra, Sp.OG',poli:'OBG',hari:[1,2,4],jam:['16:00','19:00']},
+ {id:4,nama:'dr. Nadira Kusuma, Sp.A',poli:'ANK',hari:[1,3,5],jam:['08:00','11:00']},
+ {id:5,nama:'dr. Arga Saputra, Sp.A',poli:'ANK',hari:[2,4],jam:['15:00','18:00']},
+ {id:6,nama:'dr. Bima Prakoso, Sp.A, M.Kes',poli:'ANK',hari:[3,6],jam:['09:00','12:00']},
+ {id:7,nama:'dr. Tiara Maheswari, Sp.A, M.Kes',poli:'ANK',hari:[1,4,5],jam:['16:00','19:00']},
+ {id:8,nama:'dr. Salma Khairunnisa',poli:'UMU',hari:[1,2,3,4,5],jam:['08:00','14:00']},
+ {id:9,nama:'dr. Vania Paramitha',poli:'UMU',hari:[1,2,3,4,5,6],jam:['14:00','20:00']},
+ {id:10,nama:'dr. Citra Oktaviani',poli:'UMU',hari:[2,4,6],jam:['08:00','14:00']},
+ {id:11,nama:'drg. Farah Amelia',poli:'GIG',hari:[1,3,5],jam:['09:00','13:00']},
+ {id:12,nama:'drg. Dinda Puspita',poli:'GIG',hari:[2,4,6],jam:['14:00','18:00']},
+ {id:13,nama:'dr. Reza Aditama, Sp.PD',poli:'PDL',hari:[1,3,5],jam:['16:00','19:00']},
+ {id:14,nama:'dr. Nayla Azzahra',poli:'LAK',hari:[2,5],jam:['10:00','13:00']},
+ {id:15,nama:'dr. Lukman Hartono, Sp.KFR',poli:'REH',hari:[2,4],jam:['09:00','12:00']}
+];
+const RS={telp:'(0251) 555 0100',igd:'(0251) 555 0119',alamat:'Kota Bogor (alamat contoh)'};
+const HARI=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];
+const BLN=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+const URUTHARI=[1,2,3,4,5,6,0];
+const KATK=['Antrean dan waktu tunggu','Jadwal dokter tidak sesuai','Pendaftaran dan booking','Biaya dan penjamin','Fasilitas dan kebersihan','Sikap petugas','Lainnya'];
+const CAP=2;                       // pasien per slot
+const TARGET={tunggu:30,absen:10}; // menit, persen (usulan)
+
+/* ============ BANTUAN ============ */
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+const ri=(a,b)=>a+Math.floor(rnd()*(b-a+1));
+const pick=a=>a[Math.floor(rnd()*a.length)];
+const p2=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate());
+const tgl=s=>new Date(s+'T00:00');
+const geser=(s,n)=>{const x=tgl(s);x.setDate(x.getDate()+n);return iso(x)};
+const men=t=>+t.slice(0,2)*60+ +t.slice(3);
+const jam=m=>p2(Math.floor(m/60))+':'+p2(m%60);
+const ft=t=>t.replace(':','.');
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fD=s=>{const d=tgl(s);return `${HARI[d.getDay()]}, ${d.getDate()} ${BLN[d.getMonth()]} ${d.getFullYear()}`};
+const fDs=s=>{const d=tgl(s);return `${HARI[d.getDay()].slice(0,3)}, ${d.getDate()} ${BLN[d.getMonth()]}`};
+const rel=s=>s==DB.today?'Hari ini':s==geser(DB.today,1)?'Besok':fDs(s);
+const relk=s=>s==DB.today?'hari ini':s==geser(DB.today,1)?'besok':fDs(s);
+const poli=id=>POLI.find(p=>p.id==id),dok=id=>DB.dok.find(d=>d.id==id),bk=id=>DB.bookings.find(b=>b.id==id);
+const pendek=n=>n.split(',')[0];
+const foto=(id,c='')=>`<span class="foto ${c}"><img src="${FOTO[id]}" alt=""></span>`;
+const code=()=>{const a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let s='PST-';for(let i=0;i<5;i++)s+=a[Math.floor(Math.random()*a.length)];return s};
+const daftarHari=d=>{const h=URUTHARI.filter(x=>d.hari.includes(x));
+  if(!h.length)return 'Belum ada jadwal';
+  const idx=h.map(x=>URUTHARI.indexOf(x));
+  if(h.length>2&&idx.every((x,i)=>!i||x==idx[i-1]+1))return HARI[h[0]]+' sampai '+HARI[h[h.length-1]];
+  return h.map(x=>HARI[x]).join(', ')};
+const jamPraktik=d=>ft(d.jam[0])+'–'+ft(d.jam[1]);
+
+/* ============ PENYIMPANAN ============
+   Data contoh disimpan di browser ini, jadi memuat ulang halaman tidak menghapusnya dan
+   Layar TV di jendela lain ikut berubah. Data dibuat baru setelah 4 jam atau lewat "Ulang demo". */
+const KUNCI='rsia-portfolio-1',UMUR=4*3600e3,MULAI=10*60+20;
+let DB;
+const mem={};
+const simpan=(k,v,s)=>{try{s.setItem(k,v)}catch{mem[k]=v}};
+const ambil=(k,s)=>{try{return s.getItem(k)??mem[k]}catch{return mem[k]}};
+function save(){simpan(KUNCI,JSON.stringify(DB),localStorage)}
+function load(){try{const d=JSON.parse(ambil(KUNCI,localStorage));if(d&&Date.now()-d.t0<UMUR){DB=d;return true}}catch{}return false}
+// Jam simulasi: demo selalu mulai pukul 10.20 pada hari praktik, lalu berjalan seperti biasa.
+const nowMin=()=>Math.min(MULAI+Math.floor((Date.now()-DB.t0)/60000),23*60+59);
+const nowHM=()=>jam(nowMin());
+
+const N1=['Siti','Dewi','Rina','Ani','Nurul','Maya','Intan','Lia','Yuni','Fitri','Ratna','Bunga','Tri','Putri','Ayu','Wulan','Indah','Mega','Sari','Nadia'],N1L=['Budi','Andi','Rizky','Ahmad','Hendra','Agus','Fajar','Yusuf','Dimas','Eko'],N2=['Lestari','Marlina','Suryani','Hidayat','Permata','Kartika','Astuti','Handayani','Wahyuni','Ningsih','Rahmawati','Puspita','Anggraini','Safitri','Maulida','Kurnia'],
+ N3=['Arka','Kirana','Rafa','Nayla','Zafran','Aisyah','Kenzo','Hana','Gibran','Shakila','Alya','Raka'],N4=['Pratama','Putri','Alfarizi','Azzahra','Hakim','Humaira','Wijaya','Maulida','Akbar','Ramadhani'];
+const namaUntuk=p=>p=='ANK'?pick(N3)+' '+pick(N4):(p=='OBG'||p=='LAK')?pick(N1)+' '+pick(N2):pick(rnd()<.6?N1:N1L)+' '+pick(N2.filter(x=>!['Lestari','Astuti','Ningsih'].includes(x)));
+
+const slotsOf=d=>{const [a,b]=d.jam.map(men),o=[];for(let m=a;m<b;m+=poli(d.poli).waktu)o.push(jam(m));return o};
+function nextQ(p,date){const k=p+date;DB.nomor[k]=(DB.nomor[k]||0)+1;return poli(p).pre+'-'+String(DB.nomor[k]).padStart(3,'0')}
+const mkBooking=o=>Object.assign({id:code(),nik:'3271'+p2(ri(1,99))+String(ri(1e9,9999999999)),wa:'08'+ri(11,99)+ri(1000000,9999999),penjamin:pick(['Umum','Umum','BPJS','BPJS','Asuransi']),status:'Terjadwal',channel:pick(['Web','Web','WhatsApp','Telepon','Langsung']),skips:0,wait:null},o);
+
+function buatData(){
+  seed=7;const n=new Date();if(n.getDay()==0)n.setDate(n.getDate()+1);
+  DB={t0:Date.now(),today:iso(n),dok:JSON.parse(JSON.stringify(DOK0)),bookings:[],tickets:[],wa:[],audit:[],delays:[],nomor:{},telat:{},milik:[]};
+  const praktik=s=>DB.dok.filter(d=>d.hari.includes(tgl(s).getDay()));
+  // 28 hari ke belakang, supaya dashboard bisa membandingkan dua periode
+  for(let i=28;i>=1;i--){const date=geser(DB.today,-i),ds=praktik(date);if(!ds.length)continue;
+    const k=ri(16,26)+(tgl(date).getDay()==1?6:0)+(i<=14?3:0);
+    for(let j=0;j<k;j++){const d=pick(ds),absen=rnd()<.12;
+      DB.bookings.push(mkBooking({nama:namaUntuk(d.poli),date,time:pick(slotsOf(d)),dokterId:d.id,poli:d.poli,status:absen?'Tidak hadir':'Selesai',skips:absen?2:(rnd()<.08?1:0),wait:absen?null:d.poli=='OBG'?ri(52,118):ri(8,46),queue:nextQ(d.poli,date)}))}}
+  // hari ini: dokter yang sudah mulai punya pasien selesai, diperiksa, menunggu, dan belum datang
+  const dipakai=new Set(),hari=[];
+  const ds=praktik(DB.today);let ke=0;
+  ds.forEach(d=>{const mulai=men(d.jam[0])<=MULAI,ss=slotsOf(d),l=[];
+    ss.forEach((t,i)=>{const jml=mulai?(i<6?(rnd()<.55?2:1):(rnd()<.85?1:0)):(rnd()<.45?1:0);for(let x=0;x<jml;x++)l.push(t)});
+    l.splice(mulai?18:6);
+    // Kandungan sengaja dibuat lebih tertinggal dari jadwal daripada poli lain
+    let sudah=mulai?l.filter(t=>men(t)<=MULAI-(d.poli=='OBG'?45:20)).length:0;if(mulai&&sudah<1)sudah=1;
+    l.forEach((t,i)=>{let nama;do nama=namaUntuk(d.poli);while(dipakai.has(nama));dipakai.add(nama);
+      let status='Terjadwal',skips=0,wait=null,panggil=null;
+      if(mulai){if(i<sudah){status='Selesai';wait=d.poli=='OBG'?ri(35,80):ri(6,32)}
+        else if(i==sudah){status=ke%3==1?'Dipanggil':'Dilayani';panggil=MULAI-ri(1,9)}
+        else if(i==sudah+1&&ke==0){status='Dilewati';skips=1}
+        else if(i<=sudah+3)status='Hadir'}
+      hari.push(mkBooking({nama,date:DB.today,time:t,dokterId:d.id,poli:d.poli,status,skips,wait,panggil}))});
+    if(mulai)ke++});
+  hari.sort((a,b)=>a.time.localeCompare(b.time)).forEach(b=>{b.queue=nextQ(b.poli,b.date);DB.bookings.push(b)});
+  hari.filter(b=>b.panggil).sort((a,b)=>a.panggil-b.panggil).forEach(b=>{
+    DB.wa.unshift({t:jam(b.panggil),to:b.nama,text:`Nomor antrean ${b.queue} dipanggil. Silakan menuju ruang ${poli(b.poli).nama}.`,type:'Panggilan'});
+    DB.audit.unshift({t:jam(b.panggil),aksi:'Panggil',detail:b.queue+' · '+b.nama})});
+  // enam hari ke depan
+  for(let i=1;i<=6;i++){const date=geser(DB.today,i),dd=praktik(date);if(!dd.length)continue;
+    const l=[];for(let j=0;j<ri(8,16);j++){const d=pick(dd);l.push(mkBooking({nama:namaUntuk(d.poli),date,time:pick(slotsOf(d)),dokterId:d.id,poli:d.poli}))}
+    l.sort((a,b)=>a.time.localeCompare(b.time)).forEach(b=>{b.queue=nextQ(b.poli,date);DB.bookings.push(b)})}
+  [[0,'Menunggu poli anak lebih dari 1,5 jam padahal sudah booking jam 16.00.','Diproses',2],[1,'Di Instagram tertulis dokter praktik Kamis, ternyata sedang tidak ada.','Baru',1],[2,'Sudah isi form booking tapi tidak ada konfirmasi apa pun.','Baru',1],[3,'Tidak jelas apakah BPJS bisa dipakai untuk poli gigi.','Diproses',4],[4,'Toilet area tunggu kurang bersih sore hari.','Selesai',6],[5,'Petugas pendaftaran kurang ramah saat menjelaskan alur.','Selesai',9],[2,'Hari yang saya pilih "tidak tersedia", tidak tahu harus pilih apa.','Baru',0],[0,'Tidak tahu sudah nomor berapa, harus tanya berkali-kali ke loket.','Diproses',3]]
+   .forEach((t,i)=>DB.tickets.push({id:'KLH-'+String(i+1).padStart(3,'0'),kat:KATK[t[0]],pesan:t[1],nama:pick(N1)+' '+pick(N2),kontak:'08'+ri(11,99)+ri(1000000,9999999),status:t[2],umur:t[3],balasan:t[2]=='Selesai'?['Terima kasih masukannya. Sudah kami tindak lanjuti dengan unit terkait.']:t[2]=='Diproses'?['Terima kasih, masukan Anda sedang kami cek dengan petugas yang bertugas hari itu.']:[]}));
+  DB.delays=[[2,3,30],[4,3,45],[5,1,20],[8,7,30],[10,3,60],[17,3,40],[19,1,25]].map(([d,dokterId,min])=>({date:geser(DB.today,-d),dokterId,min}));
+  save()
+}
+
+/* ============ ATURAN ANTREAN ============ */
+const AKTIF=['Terjadwal','Hadir','Dipanggil','Dilayani'];
+const byOrder=(a,b)=>a.time.localeCompare(b.time)||String(a.queue).localeCompare(String(b.queue));
+const todayQ=()=>DB.bookings.filter(b=>b.date==DB.today&&b.status!='Batal').sort(byOrder);
+const dokQueue=id=>todayQ().filter(b=>b.dokterId==id);
+const busyFor=id=>dokQueue(id).find(b=>['Dipanggil','Dilayani'].includes(b.status));
+const nextFor=id=>dokQueue(id).find(b=>b.status=='Hadir');
+const telat=id=>DB.telat[id]||0;
+const telatList=()=>DB.dok.filter(d=>telat(d.id));
+const dokHariIni=()=>DB.dok.filter(d=>d.hari.includes(tgl(DB.today).getDay())||dokQueue(d.id).length).sort((a,b)=>a.jam[0].localeCompare(b.jam[0])||a.id-b.id);
+const sedangPraktik=d=>men(d.jam[0])<=nowMin()&&(nowMin()<men(d.jam[1])||!!busyFor(d.id)||!!nextFor(d.id));
+const dipakaiSlot=(dId,date,time,kecuali)=>DB.bookings.filter(b=>b.dokterId==dId&&b.date==date&&b.time==time&&b.status!='Batal'&&b.id!=kecuali).length;
+const sisa=(d,date,t,kecuali)=>CAP-dipakaiSlot(d.id,date,t,kecuali);
+const slotBuka=(d,date)=>slotsOf(d).filter(t=>date!=DB.today||men(t)>nowMin());
+function dates(d){const o=[];for(let i=0;i<21&&o.length<7;i++){const s=geser(DB.today,i);if(d.hari.includes(tgl(s).getDay())&&slotBuka(d,s).length)o.push(s)}return o}
+function terdekat(d){for(const s of dates(d)){const t=slotBuka(d,s).find(t=>sisa(d,s,t)>0);if(t)return{date:s,time:t}}return null}
+const aheadOf=b=>DB.bookings.filter(x=>x.date==b.date&&x.dokterId==b.dokterId&&x.id!=b.id&&AKTIF.includes(x.status)&&byOrder(x,b)<0).length;
+// Perkiraan jam dipanggil, dibulatkan ke 5 menit
+function perkiraan(b){const d=dok(b.dokterId),per=poli(d.poli).waktu/CAP,s=men(b.time);let m;
+  if(b.date==DB.today){const mulai=Math.max(nowMin(),men(d.jam[0])+telat(d.id));m=Math.max(s+telat(d.id),mulai+aheadOf(b)*per)}
+  else m=s+DB.bookings.filter(x=>x.date==b.date&&x.dokterId==b.dokterId&&x.time==b.time&&x.id!=b.id&&x.status!='Batal'&&byOrder(x,b)<0).length*per;
+  return ft(jam(Math.ceil(m/5)*5))}
+
+/* ============ PERUBAHAN DATA ============ */
+const sendWA=(to,text,type)=>DB.wa.unshift({t:nowHM(),to,text,type});
+const logA=(aksi,detail)=>DB.audit.unshift({t:nowHM(),aksi,detail});
+const bawaan=b=>'KTP'+(b.penjamin=='BPJS'?', kartu BPJS'+(poli(b.poli).rujuk?', dan surat rujukan':''):b.penjamin=='Asuransi'?' dan kartu asuransi':'');
+const waText=(b,judul='Booking Anda terkonfirmasi.')=>`RSIA Pasutri Bogor
+Halo ${b.nama.split(' ')[0]}. ${judul}
+
+Kode: ${b.id}
+Nomor antrean: ${b.queue}
+${poli(b.poli).nama}, ${dok(b.dokterId).nama}
+${fD(b.date)}, pukul ${ft(b.time)}
+Perkiraan dipanggil: sekitar ${perkiraan(b)}
+
+Datang 15 menit lebih awal dan bawa ${bawaan(b)}.
+Untuk mengubah atau membatalkan, balas UBAH atau BATAL.`;
+
+function setStatus(id,s){const b=bk(id),lama=b.status;b.status=s;
+  if(s=='Selesai')b.wait=Math.max(5,(b.panggil||nowMin())-men(b.time)+ri(5,15));
+  if(s=='Hadir')logA('Check-in',b.queue+' · '+b.nama);
+  if(s=='Dipanggil'){b.panggil=nowMin()+(Date.now()%60000)/60000;const re=lama=='Dilewati';
+    sendWA(b.nama,`Nomor antrean ${b.queue} dipanggil${re?' ulang':''}. Silakan menuju ruang ${poli(b.poli).nama}.`,re?'Panggil ulang':'Panggilan');logA(re?'Panggil ulang':'Panggil',b.queue+' · '+b.nama)}
+  if(s=='Tidak hadir'){sendWA(b.nama,`Anda tercatat tidak hadir untuk jadwal pukul ${ft(b.time)}. Balas JADWAL ULANG untuk memilih waktu baru.`,'Tidak hadir');logA(b.skips>1?'Dilewati 2 kali, dianggap tidak hadir':'Tidak hadir',b.queue+' · '+b.nama)}}
+function lewati(id){const b=bk(id);b.skips++;
+  if(b.skips>=2){setStatus(id,'Tidak hadir');return b.queue+' sudah dua kali tidak muncul dan dicatat tidak hadir'}
+  b.status='Dilewati';sendWA(b.nama,`Nomor ${b.queue} dilewati karena Anda tidak ada di ruang tunggu. Lapor ke loket agar dipanggil ulang. Kesempatan panggil ulang: 1 kali.`,'Dilewati');
+  logA('Dilewati',b.queue+' · '+b.nama);return b.queue+' dilewati. Pasien diberi tahu lewat WhatsApp'}
+function setTelat(id,min){const d=dok(id),kena=dokQueue(id).filter(b=>['Terjadwal','Hadir','Dilewati'].includes(b.status));
+  DB.delays=DB.delays.filter(x=>!(x.date==DB.today&&x.dokterId==id));DB.telat[id]=min;
+  if(min){kena.forEach(b=>sendWA(b.nama,`${d.nama} terlambat sekitar ${min} menit. Perkiraan Anda dipanggil menjadi pukul ${perkiraan(b)}.`,'Dokter terlambat'));DB.delays.push({date:DB.today,dokterId:id,min});logA('Dokter terlambat',`${d.nama}, ${min} menit · ${kena.length} pasien diberi tahu`);return `${kena.length} pasien diberi tahu bahwa dokter terlambat ${min} menit`}
+  kena.forEach(b=>sendWA(b.nama,`${d.nama} sudah hadir dan praktik dimulai.`,'Dokter hadir'));logA('Dokter hadir',d.nama);return `${kena.length} pasien diberi tahu bahwa dokter sudah hadir`}
+
+/* ============ VALIDASI ============ */
+const CEK={
+ nama:f=>(f.nama||'').trim().length>=3||'Isi nama lengkap pasien',
+ nik:f=>/^\d{16}$/.test(f.nik||'')||(f.nik?`NIK terdiri dari 16 angka, baru terisi ${f.nik.length}`:'Isi 16 angka NIK pasien'),
+ lahir:f=>!f.lahir?'Isi tanggal lahir pasien':tgl(f.lahir)<=tgl(DB.today)||'Tanggal lahir tidak boleh di masa depan',
+ wa:f=>/^(08|\+?628)\d{7,11}$/.test((f.wa||'').replace(/[\s-]/g,''))||'Isi nomor yang aktif di WhatsApp, contoh 0812 3456 7890',
+ pj:f=>f.untuk=='sendiri'||(f.pj||'').trim().length>=3||'Isi nama penanggung jawab',
+ hub:f=>f.untuk!='lain'||!!f.hub||'Pilih hubungan dengan pasien',
+ noBpjs:f=>f.penjamin!='BPJS'||/^\d{13}$/.test(f.noBpjs||'')||'Nomor kartu BPJS terdiri dari 13 angka',
+ rujukan:f=>f.penjamin!='BPJS'||!poli(S.book.poli)?.rujuk||(f.rujukan||'').trim().length>5||'Isi nomor rujukan dari puskesmas atau klinik',
+ asuransi:f=>f.penjamin!='Asuransi'||!!(f.asuransi||'').trim()||'Isi nama asuransi',
+ polis:f=>f.penjamin!='Asuransi'||!!(f.polis||'').trim()||'Isi nomor polis atau kartu'
+};
+const periksa=(k,f)=>{const r=CEK[k](f);return r===true?null:r};
+const validate=f=>Object.fromEntries(Object.keys(CEK).map(k=>[k,periksa(k,f)]).filter(x=>x[1]));
+
+/* ============ KEADAAN SESI ============ */
+const S=Object.assign({book:{f:{}},poli:'all',q:'',buka:[],kode:'',cekErr:null,mk:{},lacakErr:null,cari:'',tglBk:'all',lim:40,jadPoli:'all',range:7},JSON.parse(ambil('rsia-portfolio-sesi',{getItem:k=>sessionStorage.getItem(k)})||'{}'));
+const saveS=()=>simpan('rsia-portfolio-sesi',JSON.stringify(S),{setItem:(k,v)=>sessionStorage.setItem(k,v)});
+
+const head=(t,p='',r='')=>`<div class="ph"><div><h1 tabindex="-1">${t}</h1>${p?`<p>${p}</p>`:''}</div>${r}</div>`;
+const LABEL={Terjadwal:['Belum datang',''],Hadir:['Menunggu','wa'],Dipanggil:['Dipanggil','go'],Dilayani:['Diperiksa','go'],Dilewati:['Dilewati','no'],Selesai:['Selesai','ok'],'Tidak hadir':['Tidak hadir','no'],Batal:['Dibatalkan','']};
+const st=b=>{const [l,c]=LABEL[b.status];return `<span class="st ${c}">${b.status=='Terjadwal'&&b.date>DB.today?'Terjadwal':l}</span>`};
+const cariInp=(id,ph,v,lbl)=>`<div class="cari">${ic('search')}<input class="inp" id="${id}" type="search" placeholder="${ph}" aria-label="${lbl||ph}" value="${esc(v)}" autocomplete="off"></div>`;
+
+/* Karcis: satu bentuk yang dipakai di beranda, booking, bukti, status, dan layar */
+function karcis(o){const k='<span class="kosong"></span>';
+  const no=o.queue||(o.poli?`${poli(o.poli).pre}<i>-000</i>`:'<i>A-000</i>');
+  return `<div class="karcis"><div class="k1"><div class="kt"><span>Nomor antrean</span><span>${o.id||''}</span></div><div class="kn">${no}</div><div class="kp">${o.poli?poli(o.poli).nama:'Pilih dokter untuk mulai'}</div><div class="kd">${o.dokterId?esc(pendek(dok(o.dokterId).nama)):'&nbsp;'}</div></div>
+  <div class="k2"><dl><dt>Tanggal</dt><dd>${o.date?fD(o.date).replace(/ \d{4}$/,''):k}</dd><dt>Jam booking</dt><dd>${o.time?ft(o.time):k}</dd><dt>Perkiraan dipanggil</dt><dd class="big">${o.est||k}</dd></dl>${o.kaki?`<div class="kf">${o.kaki}</div>`:''}</div></div>`}
+
+/* ---- Beranda ---- */
+function barisDokter(d,mode){const n=terdekat(d);
+  return `<li class="dr">${foto(d.id,'l')}<div><div class="n">${esc(d.nama)}</div><div class="r">${daftarHari(d)}, <span class="nw">${jamPraktik(d)}</span></div></div>
+  <div class="r">${n?`Jam kosong terdekat<br><b>${rel(n.date)}, ${ft(n.time)}</b>`:'Belum ada jam kosong'}</div>
+  <button class="btn ${mode=='pilih'?'':'alt'}" data-act="pickdok" data-v="${d.id}" ${n?'':'disabled'} aria-label="${mode=='pilih'?'Pilih':'Booking'} ${esc(d.nama)}">${mode=='pilih'?'Pilih':'Booking'}</button></li>`}
+function beranda(){
+  const d=dok(4),n=dates(d)[0]||DB.today;
+  const buka=dokHariIni();
+  const jalan=buka.filter(sedangPraktik).length,tunggu=todayQ().filter(b=>b.status=='Hadir').length;
+  return `<section class="hero"><div class="wrap"><div class="hero-t"><h1 tabindex="-1">Daftar ke dokter dari rumah, datang saat giliran Anda</h1><p>Pilih dokter dan jam yang masih kosong. Nomor antrean dan perkiraan waktunya dikirim ke WhatsApp Anda.</p><div class="acts"><a class="btn lg" href="#/booking">Booking dokter</a><a class="btn lg alt" href="#/cek">Cek booking</a></div></div>
+   <div class="hero-v">${karcis({queue:'B-004',poli:'ANK',dokterId:4,date:n,time:'08:40',est:'08.50',id:'Contoh'})}</div></div></section>
+  <div class="wrap">
+  <section class="blok duo"><div><h2>Pilih poli</h2><p>Belum yakin harus ke poli mana? Telepon pendaftaran di <span class="nw">${RS.telp}</span>.</p></div>
+   <div>${cariInp('hs','Cari nama dokter atau poli','')}<ul class="baris" style="margin-top:16px">${POLI.map(p=>{const l=DB.dok.filter(d=>d.poli==p.id),t=l.map(terdekat).filter(Boolean).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time))[0];return `<li><button class="poli" data-act="kepoli" data-v="${p.id}"><b>${p.nama}</b><span class="sm mut">${l.length} dokter</span><span class="sm sec">${t?`Jam kosong ${relk(t.date)}, ${ft(t.time)}`:'Belum ada jam kosong'}</span>${ic('arr')}</button></li>`}).join('')}</ul></div></section>
+  <section class="blok duo"><div><h2>Praktik hari ini</h2><p>${fD(DB.today)}. ${jalan} dokter sedang praktik dan ${tunggu} pasien menunggu dipanggil.</p><p><a class="a" href="#/antrean">Lihat antrean lengkap</a></p></div>
+   <div><div class="kepala"><span></span><span>Dokter</span><span>Nomor sekarang</span><span>Antrean</span><span></span></div><ul class="baris">${buka.map(barisLive).join('')}</ul></div></section></div>`}
+function barisLive(d){const cur=busyFor(d.id),w=dokQueue(d.id).filter(b=>b.status=='Hadir').length,mulai=men(d.jam[0])<=nowMin();
+  return `<li class="live">${foto(d.id)}<div><div style="font-weight:500">${esc(d.nama)}</div><div class="sm sec">${poli(d.poli).nama}</div></div>
+  <div class="no ${cur?'':'kosong'}">${cur?cur.queue:mulai?'Kosong':'Mulai '+ft(d.jam[0])}</div>
+  <div class="sm sec">${telat(d.id)?`<span style="color:var(--warn)">Dokter terlambat ${telat(d.id)} menit</span>`:mulai?`${w} menunggu, sampai ${ft(d.jam[1])}`:`Sampai ${ft(d.jam[1])}`}</div>
+  <button class="lnk" data-act="pickdok" data-v="${d.id}" ${terdekat(d)?'':'hidden'}>Booking</button></li>`}
+
+/* ---- Dokter ---- */
+const tabPoli=(act,v)=>`<div class="tt" role="group" aria-label="Saring menurut poli"><button data-act="${act}" data-v="all" aria-pressed="${v=='all'}">Semua poli</button>${POLI.map(p=>`<button data-act="${act}" data-v="${p.id}" aria-pressed="${v==p.id}">${p.nama}</button>`).join('')}</div>`;
+function daftarDokter(mode){const q=S.q.toLowerCase().trim(),l=DB.dok.filter(d=>(S.poli=='all'||d.poli==S.poli)&&(!q||(d.nama+' '+poli(d.poli).nama).toLowerCase().includes(q)));
+  if(!l.length)return `<div class="kosongan">Tidak ada dokter dengan kata kunci “${esc(S.q)}”. <button class="a" data-act="bersih">Tampilkan semua dokter</button></div>`;
+  const nilai=d=>{const n=terdekat(d);return n?n.date+n.time:'9'};
+  return POLI.filter(p=>l.some(d=>d.poli==p.id)).map(p=>`<section class="grup">${S.poli=='all'?`<h2>${p.nama}</h2>`:''}<ul class="baris">${l.filter(d=>d.poli==p.id).sort((a,b)=>nilai(a).localeCompare(nilai(b))).map(d=>barisDokter(d,mode)).join('')}</ul></section>`).join('')}
+const dokterView=()=>`<div class="wrap page">${head('Jadwal dokter','Hari praktik, jam, dan jam kosong terdekat setiap dokter.',`<div style="width:320px;max-width:100%">${cariInp('dq','Cari nama atau poli',S.q)}</div>`)}${tabPoli('fpoli',S.poli)}<div id="dlist">${daftarDokter()}</div></div>`;
+
+/* ---- Booking ---- */
+const LANGKAH=[['dokter','Dokter'],['jadwal','Jadwal'],['data','Data pasien'],['periksa','Periksa']];
+const draf=()=>{const B=S.book;return{id:'',queue:'',poli:B.poli,dokterId:B.dok,date:B.date,time:B.time}};
+function karcisDraf(){const B=S.book,o=draf();if(B.ubah){const b=bk(B.ubah);o.id=b.id}
+  if(B.time)o.est=perkiraan({...o,id:B.ubah||'-',queue:'~'});
+  o.kaki=B.time?`${B.f.nama?`Atas nama ${esc(B.f.nama)}. `:''}Nomor diberikan setelah booking dikonfirmasi.`:B.dok?'Pilih tanggal dan jam untuk melihat perkiraan waktunya.':'Karcis ini terisi sesuai pilihan Anda.';
+  return karcis(o)}
+function booking(step){const B=S.book,i=LANGKAH.findIndex(x=>x[0]==step);
+  const isi={dokter:bDokter,jadwal:bJadwal,data:bData,periksa:bPeriksa}[step]();
+  const u=B.ubah&&bk(B.ubah);
+  return `<div class="wrap page"><ol class="langkah" aria-label="Langkah booking">${LANGKAH.map(([k,n],j)=>`<li class="${j<i?'done':j==i?'on':''}">${j<i&&!(u&&k!='jadwal')?`<button data-act="ke" data-v="${k}">${n}</button>`:`<span ${j==i?'aria-current="step"':''}>${n}</span>`}</li>`).join('')}</ol>
+  <div class="bk"><div><p class="hanya-hp sm mut" style="margin-bottom:4px">Langkah ${i+1} dari 4</p>${u?`<div class="ket" style="margin-bottom:24px">${ic('info')}<span>Mengubah jadwal ${u.id}. Jadwal lama (${fDs(u.date)}, ${ft(u.time)}) tetap berlaku sampai jadwal baru Anda simpan. <button class="a" data-act="bataluubah">Tidak jadi mengubah</button></span></div>`:''}${isi}</div><aside aria-label="Karcis Anda">${karcisDraf()}</aside></div></div>`}
+const aksi=(kembali,btn)=>{const B=S.book,d=B.dok&&dok(B.dok);return `<div class="aksi"><button class="lnk" data-act="ke" data-v="${kembali}">${ic('back')}Kembali</button><div class="ringkas"><b>${d?esc(pendek(d.nama)):''}</b>${B.time?`${rel(B.date)}, ${ft(B.time)}`:'Pilih jam'}</div>${btn}</div>`};
+const bDokter=()=>`${head('Mau periksa ke dokter siapa?','Dokter dengan jam kosong paling cepat ada di urutan atas.')}${tabPoli('fpoli',S.poli)}<div class="dalam">${daftarDokter('pilih')}</div>`;
+function bJadwal(){const B=S.book,d=dok(B.dok),ds=dates(d);
+  if(!ds.includes(B.date)){B.date=(terdekat(d)||{}).date||ds[0];B.time=null}
+  const sl=B.date?slotBuka(d,B.date):[];
+  if(B.time&&(!sl.includes(B.time)||sisa(d,B.date,B.time,B.ubah)<1))B.time=null;
+  if(!B.date)return `${head('Pilih tanggal dan jam')}<div class="ket w">${ic('info')}<span>${esc(d.nama)} belum punya jadwal dalam tiga minggu ke depan. <button class="a" data-act="ke" data-v="dokter">Pilih dokter lain</button></span></div>`;
+  return `${head('Pilih tanggal dan jam',`${esc(d.nama)}, ${poli(d.poli).nama}. Praktik ${daftarHari(d)}.`)}
+  <div class="tgl" role="group" aria-label="Tanggal">${ds.map(x=>{const t=tgl(x);return `<button data-act="bdate" data-v="${x}" aria-pressed="${B.date==x}" aria-label="${fD(x)}">${x==DB.today?'Hari ini':HARI[t.getDay()]}<b>${t.getDate()}</b>${BLN[t.getMonth()]}</button>`}).join('')}</div>
+  <h3 style="margin-bottom:8px">Jam kosong ${relk(B.date)}</h3>
+  <div class="jam">${sl.map(t=>{const s=sisa(d,B.date,t,B.ubah);return `<button data-act="btime" data-v="${t}" aria-pressed="${B.time==t}" ${s<1?'disabled':''}>${ft(t)}<small>${s<1?'Penuh':s==1?'Sisa 1':''}</small></button>`}).join('')}</div>
+  ${telat(d.id)&&B.date==DB.today?`<div class="ket w" style="margin-top:20px">${ic('clock')}<span>Dokter terlambat ${telat(d.id)} menit hari ini. Perkiraan waktu sudah disesuaikan.</span></div>`:''}
+  ${aksi(B.ubah?'batal':'dokter',`<button class="btn lg" data-act="ke" data-v="${B.ubah?'periksa':'data'}" ${B.time?'':'disabled'}>Lanjut</button>`)}`}
+const errHtml=(k,e)=>`<div class="err" id="e_${k}" role="alert">${e||''}</div>`;
+function fld(k,l,o={}){const f=S.book.f,e=(S.book.err||{})[k];
+  return `<div class="f"><label for="f_${k}">${l}</label><input class="inp" id="f_${k}" data-f="${k}" type="${o.type||'text'}" value="${esc(f[k]||'')}" ${o.ph?`placeholder="${o.ph}"`:''} ${o.x||''} aria-describedby="e_${k}" ${e?'aria-invalid="true"':''}>${errHtml(k,e)}${o.h?`<div class="bantu">${o.h}</div>`:''}</div>`}
+const radio=(k,ops,v)=>`<div class="ops" role="radiogroup">${ops.map(([a,l])=>`<label class="op"><input type="radio" name="${k}" id="r_${k}_${a}" data-r="${k}" value="${a}" ${v==a?'checked':''}>${l}</label>`).join('')}</div>`;
+function bData(){const B=S.book,f=B.f,p=poli(B.poli),anak=f.untuk=='anak';
+  return `${head('Data pasien','',`<button class="a sm" data-act="isicontoh">Isi dengan data contoh</button>`)}
+  <fieldset class="fs"><legend>Siapa yang akan diperiksa?</legend>${radio('untuk',[['sendiri','Saya sendiri'],['anak','Anak saya'],['lain','Keluarga lain']],f.untuk)}
+  ${fld('nama',f.untuk=='sendiri'?'Nama lengkap Anda':'Nama lengkap pasien',{x:'autocomplete="off"'})}
+  <div class="fg">${fld('nik','NIK pasien',{x:'inputmode="numeric" maxlength="16" autocomplete="off"',h:anak?'Ada di Kartu Keluarga atau KIA':'16 angka di KTP'})}${fld('lahir','Tanggal lahir',{type:'date',x:`max="${DB.today}"`})}</div>
+  ${f.untuk=='sendiri'?'':`<div class="fg">${fld('pj',anak?'Nama orang tua':'Nama Anda, sebagai penanggung jawab')}${anak?'':`<div class="f"><label for="f_hub">Hubungan dengan pasien</label><select class="inp" id="f_hub" data-f="hub" aria-describedby="e_hub" ${(B.err||{}).hub?'aria-invalid="true"':''}><option value="">Pilih hubungan</option>${['Suami','Istri','Anak','Orang tua','Saudara','Lainnya'].map(x=>`<option ${f.hub==x?'selected':''}>${x}</option>`).join('')}</select>${errHtml('hub',(B.err||{}).hub)}</div>`}</div>`}
+  ${fld('wa','Nomor WhatsApp Anda',{type:'tel',ph:'0812 3456 7890',x:'inputmode="tel" autocomplete="off"',h:'Nomor antrean dan pengingat dikirim ke sini'})}</fieldset>
+  <fieldset class="fs"><legend>Biaya ditanggung oleh</legend>${radio('penjamin',[['Umum','Bayar sendiri'],['BPJS','BPJS Kesehatan'],['Asuransi','Asuransi lain']],f.penjamin)}
+  ${f.penjamin=='BPJS'?`<div class="fg">${fld('noBpjs','Nomor kartu BPJS',{x:'inputmode="numeric" maxlength="13" autocomplete="off"',h:'13 angka di kartu atau aplikasi Mobile JKN'})}${p.rujuk?fld('rujukan','Nomor rujukan',{x:'autocomplete="off"',h:'Dari puskesmas atau klinik, masih berlaku'}):''}</div>${p.rujuk?'':`<p class="sm mut" style="margin-bottom:12px">Poli ${p.nama} tidak memerlukan nomor rujukan saat mendaftar.</p>`}`:''}
+  ${f.penjamin=='Asuransi'?`<div class="fg">${fld('asuransi','Nama asuransi')}${fld('polis','Nomor polis atau kartu',{x:'autocomplete="off"'})}</div>`:''}</fieldset>
+  ${aksi('jadwal','<button class="btn lg" data-act="tovalid">Lanjut</button>')}`}
+const penjTeks=f=>f.penjamin=='BPJS'?'BPJS Kesehatan':f.penjamin=='Asuransi'?esc(f.asuransi||'Asuransi'):'Bayar sendiri';
+function bPeriksa(){const B=S.book,f=B.f,d=dok(B.dok);
+  if(B.ubah){const b=bk(B.ubah);return `${head('Simpan jadwal baru?')}<dl class="tinjau"><div><dt>Jadwal lama</dt><dd><span class="mut">${fD(b.date)}, ${ft(b.time)}</span></dd><span></span></div><div><dt>Jadwal baru</dt><dd><b>${fD(B.date)}, ${ft(B.time)}</b><p>${esc(d.nama)}</p></dd><button class="a sm" data-act="ke" data-v="jadwal">Ubah</button></div><div><dt>Pasien</dt><dd><b>${esc(b.nama)}</b></dd><span></span></div></dl>
+   ${b.date!=B.date?`<div class="ket">${ic('info')}<span>Karena tanggalnya berganti, Anda mendapat nomor antrean baru. Kode booking tetap ${b.id}.</span></div>`:''}
+   ${aksi('jadwal','<button class="btn lg" data-act="simpanubah">Simpan jadwal baru</button>')}`}
+  return `${head('Periksa sebelum dikirim')}<dl class="tinjau">
+  <div><dt>Dokter</dt><dd><b>${esc(d.nama)}</b><p>${poli(d.poli).nama}</p></dd><button class="a sm" data-act="ke" data-v="dokter">Ubah<span class="sr"> dokter</span></button></div>
+  <div><dt>Jadwal</dt><dd><b>${fD(B.date)}, ${ft(B.time)}</b></dd><button class="a sm" data-act="ke" data-v="jadwal">Ubah<span class="sr"> jadwal</span></button></div>
+  <div><dt>Pasien</dt><dd><b>${esc(f.nama)}</b><p>NIK ${esc(f.nik)}<br>Lahir ${fD(f.lahir).split(', ')[1]}${f.untuk=='sendiri'?'':`<br>Penanggung jawab ${esc(f.pj)}`}</p></dd><button class="a sm" data-act="ke" data-v="data">Ubah<span class="sr"> data pasien</span></button></div>
+  <div><dt>WhatsApp</dt><dd><b>${esc(f.wa)}</b></dd><button class="a sm" data-act="ke" data-v="data">Ubah<span class="sr"> nomor</span></button></div>
+  <div><dt>Biaya</dt><dd><b>${penjTeks(f)}</b>${f.penjamin=='BPJS'?`<p>Kartu ${esc(f.noBpjs)}${f.rujukan&&poli(B.poli).rujuk?`<br>Rujukan ${esc(f.rujukan)}`:''}</p>`:f.penjamin=='Asuransi'?`<p>Polis ${esc(f.polis)}</p>`:''}</dd><button class="a sm" data-act="ke" data-v="data">Ubah<span class="sr"> penjamin</span></button></div></dl>
+  <label class="cek"><input type="checkbox" id="setuju" ${f.setuju?'checked':''}><span>Saya setuju data ini dipakai RSIA Pasutri untuk pendaftaran, sesuai kebijakan privasi rumah sakit.</span></label>${errHtml('setuju',(B.err||{}).setuju)}
+  ${aksi('data','<button class="btn lg" data-act="confirm">Konfirmasi booking</button>')}`}
+function selesai(){const B=S.book,b=bk(B.done);if(!b)return null;
+  const datang=ft(jam(men(b.time)-15));
+  return `<div class="wrap page"><div class="jadi">${karcis({...b,est:perkiraan(b),kaki:`Atas nama ${esc(b.nama)}`})}
+  <div>${head(B.diubah?'Jadwal baru tersimpan':'Booking tersimpan',`Bukti ini sudah dikirim ke WhatsApp ${esc(b.wa)}. Kode booking <b class="nw" style="color:var(--ink)">${b.id}</b> dipakai untuk melihat status, mengubah, atau membatalkan.`)}
+  <ol class="urut"><li><b>Pukul ${datang}</b><span>Datang ke loket pendaftaran, 15 menit lebih awal. Bawa ${bawaan(b)}.</span></li><li><b>Di loket</b><span>Sebutkan nomor ${b.queue}. Setelah check-in, Anda masuk urutan panggilan dokter.</span></li><li><b>Sekitar ${perkiraan(b)}</b><span>Nomor Anda dipanggil di layar ruang tunggu dan lewat WhatsApp.</span></li></ol>
+  <div class="acts" style="margin:28px 0 20px"><a class="btn lg" href="#/cek/${b.id}">Lihat status antrean</a><a class="lnk" href="#/booking" data-act="newbook">Booking untuk pasien lain</a></div>
+  <details class="wa"><summary>Lihat pesan WhatsApp yang diterima pasien</summary><div class="gel" style="margin-top:8px">${esc(waText(b,B.diubah?'Jadwal Anda sudah diubah.':undefined))}</div><p class="xs mut" style="margin-top:8px">Simulasi. Prototipe tidak mengirim pesan sungguhan.</p></details></div></div></div>`}
+
+/* ---- Booking saya / status ---- */
+function cek(id){if(id&&S.buka.includes(id)&&bk(id))return cekHasil(bk(id));
+  const milik=DB.milik.map(bk).filter(Boolean),c=DB.bookings.find(b=>b.date==DB.today&&b.status=='Hadir'&&aheadOf(b)>0)||DB.bookings.find(b=>b.status=='Hadir');
+  return `<div class="wrap page sempit" style="margin-inline:auto">${head('Booking saya','Lihat posisi antrean, ubah jadwal, atau batalkan booking.')}
+  ${milik.length?`<section style="margin-bottom:48px"><h2 style="margin-bottom:12px">Dibuat di perangkat ini</h2><ul class="baris">${milik.map(b=>`<li><a class="milik" href="#/cek/${b.id}"><b>${b.queue}</b><span class="sm"><span style="font-weight:500">${esc(b.nama)}</span><br><span class="sec">${rel(b.date)}, ${ft(b.time)}, ${esc(pendek(dok(b.dokterId).nama))}</span></span>${st(b)}${ic('arr')}</a></li>`).join('')}</ul></section><h2 style="margin-bottom:20px">Cari booking lain</h2>`:''}
+  <form data-form="cari"><div class="fg"><div class="f"><label for="ck">Kode booking</label><input class="inp" id="ck" placeholder="PST-XXXXX" autocomplete="off" autocapitalize="characters" value="${esc(id||S.kode)}"><div class="bantu">Ada di pesan WhatsApp konfirmasi</div></div><div class="f"><label for="cn">4 angka terakhir NIK pasien</label><input class="inp" id="cn" inputmode="numeric" maxlength="4" autocomplete="off"><div class="bantu">Supaya hanya Anda yang bisa membukanya</div></div></div>
+  ${S.cekErr?`<div class="ket b" role="alert" style="margin-bottom:20px">${ic('info')}<span>${S.cekErr}</span></div>`:''}
+  <div class="acts"><button class="btn lg">Buka booking</button>${c?`<button type="button" class="a sm" data-act="contohcek" data-v="${c.id}">Coba dengan booking contoh</button>`:''}</div></form></div>`}
+function cekHasil(b){const d=dok(b.dokterId),hari=b.date==DB.today,n=aheadOf(b),aktif=['Terjadwal','Hadir'].includes(b.status),t=telat(d.id);
+  const J=['Terdaftar','Check-in','Dipanggil','Diperiksa','Selesai'],idx={Terjadwal:0,Hadir:1,Dilewati:1,Dipanggil:2,Dilayani:3,Selesai:4}[b.status];
+  const pos=b.status=='Dipanggil'?`Giliran Anda. Silakan menuju ruang ${poli(b.poli).nama}`:b.status=='Dilayani'?'Sedang diperiksa':b.status=='Selesai'?'Pemeriksaan selesai':b.status=='Dilewati'?'Nomor Anda dilewati':b.status=='Tidak hadir'?'Tercatat tidak hadir':b.status=='Batal'?'Booking dibatalkan':!hari?`${fD(b.date)}, pukul ${ft(b.time)}`:n?`${n} orang di depan Anda`:'Anda berikutnya';
+  const ket=b.status=='Dilewati'?'Anda tidak ada saat dipanggil. Lapor ke loket pendaftaran agar dipanggil ulang. Kesempatannya tinggal 1 kali.':b.status=='Terjadwal'?(hari?`Perkiraan dipanggil sekitar pukul ${perkiraan(b)}. Check-in dulu di loket saat tiba.`:`Datang pukul ${ft(jam(men(b.time)-15))} untuk check-in. Bawa ${bawaan(b)}.`):b.status=='Hadir'?`Perkiraan dipanggil sekitar pukul ${perkiraan(b)}. Tunggu di ruang tunggu, nomor Anda akan tampil di layar.`:b.status=='Tidak hadir'||b.status=='Batal'?'Slotnya sudah dibuka lagi untuk pasien lain. Anda bisa membuat booking baru kapan saja.':b.status=='Selesai'?'Terima kasih sudah memeriksakan diri di RSIA Pasutri.':'';
+  return `<div class="wrap page"><div class="jadi">${karcis({...b,est:aktif?perkiraan(b):'',kaki:`Atas nama ${esc(b.nama)}`})}
+  <div><a class="lnk" href="#/cek" style="margin-bottom:12px">${ic('back')}Booking saya</a><h1 class="posisi" tabindex="-1" aria-live="polite">${pos}</h1><p class="sec" style="margin-top:8px;max-width:560px">${ket}</p>
+  ${aktif&&hari&&t?`<div class="ket w" style="margin-top:20px">${ic('clock')}<span>Dokter terlambat ${t} menit hari ini. Perkiraan di atas sudah disesuaikan.</span></div>`:''}
+  ${idx!=null?`<ol class="jalur">${J.map((x,i)=>`<li class="${i<idx?'done':i==idx?'cur':''}" ${i==idx?'aria-current="step"':''}>${x}</li>`).join('')}</ol>`:'<div style="height:28px"></div>'}
+  <div class="acts">${b.status=='Terjadwal'?`<button class="btn alt" data-act="resched" data-v="${b.id}">Ubah jadwal</button><button class="lnk bad" data-act="tanyabatal" data-v="${b.id}">Batalkan booking</button>`:['Batal','Tidak hadir'].includes(b.status)?`<button class="btn" data-act="pickdok" data-v="${d.id}">Booking lagi</button>`:''}${hari&&aktif?'<a class="lnk" href="#/antrean">Lihat antrean hari ini</a>':''}</div></div></div></div>`}
+
+/* ---- Antrean untuk ponsel pasien ---- */
+function antreanPub(){const ds=dokHariIni(),m=DB.milik.map(bk).find(b=>b&&b.date==DB.today&&['Terjadwal','Hadir','Dipanggil','Dilewati'].includes(b.status));
+  return `<div class="wrap page">${head('Antrean hari ini',`${fD(DB.today)}, pukul <span data-jam>${ft(nowHM())}</span>. Booking online dan pasien yang datang langsung memakai satu urutan nomor.`,`<a class="lnk" href="#/tv">${ic('tv')}Tampilan TV ruang tunggu</a>`)}
+  ${m?`<a class="ket" href="#/cek/${m.id}" style="margin-bottom:40px">${ic('karcis')}<span>Nomor Anda <b>${m.queue}</b>, ${m.status=='Dipanggil'?'sedang dipanggil':m.status=='Dilewati'?'dilewati, lapor ke loket':`${aheadOf(m)} orang di depan, perkiraan pukul ${perkiraan(m)}`}. <span class="a">Lihat status</span></span></a>`:''}
+  ${POLI.filter(p=>ds.some(d=>d.poli==p.id)).map(p=>`<section class="grup"><h2>${p.nama}</h2><ul class="baris">${ds.filter(d=>d.poli==p.id).map(d=>{const q=dokQueue(d.id),cur=busyFor(d.id),w=q.filter(b=>b.status=='Hadir'),sk=q.filter(b=>b.status=='Dilewati'),mulai=men(d.jam[0])<=nowMin();
+    return `<li class="live pub">${foto(d.id)}<div><div style="font-weight:500">${esc(d.nama)}</div><div class="sm sec">${jamPraktik(d)}</div></div><div class="no ${cur?'':'kosong'}">${cur?cur.queue:mulai?'Kosong':'Mulai '+ft(d.jam[0])}</div><div class="sm sec">${w.length?`Berikutnya ${w.slice(0,3).map(b=>b.queue).join(', ')}${w.length>3?`, dan ${w.length-3} lagi`:''}`:'Belum ada yang menunggu'}${sk.length?`<br><span style="color:var(--bad)">Dilewati ${sk.map(b=>b.queue).join(', ')}, lapor ke loket</span>`:''}${telat(d.id)?`<br><span style="color:var(--warn)">Dokter terlambat ${telat(d.id)} menit</span>`:''}</div></li>`}).join('')}</ul></section>`).join('')}</div>`}
+
+/* ---- Masukan ---- */
+function masukan(id){const t=id&&DB.tickets.find(x=>x.id==id),k=S.mk;
+  const kiri=k.ok?`<div><h2>Masukan terkirim</h2><p class="sec" style="margin:8px 0 20px">Nomor tiket Anda <b style="color:var(--ink)">${k.ok}</b>. Target balasan kami 1 × 24 jam. Simpan nomornya untuk melihat jawaban.</p><div class="acts"><a class="btn" href="#/masukan/${k.ok}">Lihat tiket</a><button class="lnk" data-act="mkbaru">Tulis masukan lain</button></div></div>`
+  :`<form data-form="masukan" novalidate><h2 style="margin-bottom:20px">Tulis masukan</h2><div class="f"><label for="kk">Tentang apa?</label><select class="inp" id="kk" data-m="kat">${KATK.map(x=>`<option ${k.kat==x?'selected':''}>${x}</option>`).join('')}</select></div>
+  <div class="f"><label for="km">Ceritakan kejadiannya</label><textarea class="inp" id="km" rows="5" data-m="pesan" aria-describedby="e_km" ${k.err?.pesan?'aria-invalid="true"':''}>${esc(k.pesan||'')}</textarea>${errHtml('km',k.err?.pesan)}<div class="bantu">Sebutkan poli dan tanggalnya supaya cepat kami telusuri</div></div>
+  <div class="fg"><div class="f"><label for="kn">Nama <span class="mut" style="font-weight:400">(boleh kosong)</span></label><input class="inp" id="kn" data-m="nama" value="${esc(k.nama||'')}"></div><div class="f"><label for="kc">WhatsApp <span class="mut" style="font-weight:400">(kalau ingin dibalas)</span></label><input class="inp" id="kc" type="tel" data-m="wa" value="${esc(k.wa||'')}" ${k.err?.wa?'aria-invalid="true"':''}>${errHtml('kc',k.err?.wa)}</div></div>
+  <button class="btn lg">Kirim masukan</button></form>`;
+  return `<div class="wrap page">${head('Keluhan dan masukan','Setiap masukan mendapat nomor tiket, jadi Anda bisa melihat siapa yang menangani dan jawabannya.')}<div class="bk"><div>${kiri}</div>
+  <div><h2 style="margin-bottom:20px">Lacak tiket</h2><form data-form="lacak"><div class="f"><label for="kt">Nomor tiket</label><input class="inp" id="kt" placeholder="KLH-001" autocomplete="off" value="${esc(id||'')}">${id&&!t?`<div class="err" role="alert">Tiket ${esc(id)} tidak ditemukan. Periksa lagi nomornya.</div>`:''}</div><button class="btn alt full">Lacak</button></form>
+  ${t?`<div style="margin-top:24px;border-top:1px solid var(--line);padding-top:20px"><div class="rh"><b>${t.id}</b>${stT(t)}</div><p style="margin:12px 0 16px">${esc(t.pesan)}</p>${t.balasan.map(r=>`<div class="gel" style="margin-bottom:8px">${esc(r)}</div>`).join('')||'<p class="sm mut">Belum ada balasan.</p>'}</div>`:''}</div></div></div>`}
+const stT=t=>`<span class="st ${{Baru:'new',Diproses:'wa',Selesai:'ok'}[t.status]}">${t.status}</span>`;
+
+/* ---- TV ruang tunggu ---- */
+function tv(){const ds=dokHariIni().filter(d=>sedangPraktik(d)||men(d.jam[0])-nowMin()<120).slice(0,7),l=todayQ().filter(b=>['Dipanggil','Dilayani'].includes(b.status)).sort((a,b)=>(b.panggil||0)-(a.panggil||0))[0],tl=telatList();
+  return `<div class="tv"><header><div class="logo">${MARK}RSIA Pasutri Bogor</div><div class="clk" data-jam>${ft(nowHM())}</div><a href="${S.dari||'#/antrean'}">Tutup</a></header>
+  <main class="tvg"><div class="tvp" aria-live="polite">${l?`<div class="l">Nomor yang dipanggil</div><h1 class="no" tabindex="-1">${l.queue}</h1><div class="p">${poli(l.poli).nama}</div><div class="d">${esc(dok(l.dokterId).nama)}</div>`:'<h1 class="p" tabindex="-1">Belum ada nomor yang dipanggil</h1>'}</div>
+  <div class="tvl"><div class="hd"><span>Dokter</span><span>Sekarang</span><span>Berikutnya</span></div><ul>${ds.map(d=>{const c=busyFor(d.id),w=dokQueue(d.id).filter(b=>b.status=='Hadir').slice(0,2),mulai=men(d.jam[0])<=nowMin();return `<li><div><b>${esc(pendek(d.nama))}</b><small class="${telat(d.id)?'late':''}">${telat(d.id)?`Terlambat ${telat(d.id)} menit`:poli(d.poli).nama}</small></div><div class="no ${c?'':'off'}">${c?c.queue:mulai?'Kosong':'Mulai '+ft(d.jam[0])}</div><div class="nx">${w.map(b=>b.queue).join(', ')}</div></li>`}).join('')}</ul></div></main>
+  <footer>${tl.length?tl.map(d=>`${esc(pendek(d.nama))} terlambat ${telat(d.id)} menit.`).join(' ')+' ':''}Nomor terlewat? Lapor ke loket agar dipanggil ulang. IGD buka 24 jam.</footer></div>`}
+
+/* ============ STAF ============ */
+const aksiBaris=b=>{const a=(x,l,c='')=>`<button class="lnk ${c}" data-act="${x}" data-id="${b.id}">${l}</button>`,k=(x,l)=>`<button class="btn sm alt" data-act="${x}" data-id="${b.id}">${l}</button>`;
+  return {Terjadwal:a('absen','Tidak hadir')+k('hadir','Check-in'),Hadir:k('callrow','Panggil'),Dilewati:a('absen','Tidak hadir')+k('callrow','Panggil ulang'),Dipanggil:a('skip','Tidak muncul')+k('mulai','Mulai periksa'),Dilayani:k('beres','Selesai')}[b.status]||''};
+function barisPasien(b,semua,next){return `<tr class="${next?'next':''}"><td class="q">${b.queue}</td><td class="hp0">${ft(b.time)}</td><td><b>${esc(b.nama)}</b><small>${semua?`${esc(pendek(dok(b.dokterId).nama))}<span class="hanya-kecil">, ${LABEL[b.status][0].toLowerCase()}</span>`:`${b.channel}, ${b.penjamin}${b.skips&&b.status!='Dilewati'?', pernah dilewati':''}`}</small></td><td class="hp0">${st(b)}</td><td class="r"><div class="do">${aksiBaris(b)}</div></td></tr>`}
+const tabel=(rows,semua)=>`<table class="tb tbk ${semua?'semua':''}"><thead><tr><th style="width:72px">Nomor</th><th style="width:64px">Jam</th><th>Pasien</th><th style="width:128px">Status</th><th style="width:212px"><span class="sr">Tindakan</span></th></tr></thead><tbody>${rows.map(b=>barisPasien(b,semua)).join('')}</tbody></table>`;
+function antrean(id){const all=todayQ(),ds=dokHariIni(),n=s=>all.filter(b=>b.status==s).length;
+  const semua=id=='semua',d=semua?null:dok(id)||ds.find(x=>busyFor(x.id))||ds[0],q=S.cari.toLowerCase().trim();
+  let isi;
+  if(q){const r=all.filter(b=>(b.nama+' '+b.queue+' '+b.id).toLowerCase().includes(q));isi=`<div class="rh"><h2>${r.length} pasien cocok dengan “${esc(S.cari)}”</h2><button class="a sm" data-act="hapuscari">Hapus pencarian</button></div><div style="margin-top:12px">${r.length?tabel(r,true):'<p class="sec">Coba nama depan, nomor antrean, atau kode booking. Kalau belum terdaftar, pilih Daftar pasien langsung.</p>'}</div>`}
+  else if(semua)isi=`<div class="rh"><h2>Semua pasien hari ini</h2><span class="sm mut">${all.length} pasien</span></div><div style="margin-top:12px">${tabel(all,true)}</div>`;
+  else isi=ruang(d);
+  return `${head('Antrean hari ini','',`<button class="btn" data-act="formlangsung">${ic('plus')}Daftar pasien langsung</button>`)}
+  <div class="angka"><span><b data-jam>${ft(nowHM())}</b> ${fD(DB.today)}</span><span><b>${n('Hadir')}</b> menunggu</span><span><b>${n('Terjadwal')}</b> belum datang</span><span><b>${n('Dilewati')}</b> dilewati</span><span><b>${n('Selesai')}</b> selesai</span></div>
+  <div class="alat">${cariInp('sq','Check-in: cari nama, nomor, atau kode',S.cari)}</div>
+  <div class="kerja"><nav aria-label="Dokter praktik hari ini"><a class="dk" href="#/staf/antrean/semua" ${semua?'aria-current="page"':''}><span class="foto s" style="display:grid;place-items:center;color:var(--teal)">${ic('list')}</span><span><b>Semua pasien</b><small>Seluruh poli</small></span><span class="no">${all.length}</span></a>${ds.map(x=>{const c=busyFor(x.id),w=dokQueue(x.id).filter(b=>b.status=='Hadir').length;return `<a class="dk" href="#/staf/antrean/${x.id}" ${!semua&&!q&&x.id==d.id?'aria-current="page"':''}>${foto(x.id,'s')}<span style="min-width:0"><b>${esc(pendek(x.nama))}</b><small class="${telat(x.id)?'late':''}">${telat(x.id)?`Terlambat ${telat(x.id)} menit`:men(x.jam[0])>nowMin()?`Mulai ${ft(x.jam[0])}`:`${w} menunggu`}</small></span><span class="no">${c?c.queue:''}</span></a>`}).join('')}</nav><section class="ruang">${isi}</section></div>`}
+function ruang(d){const q=dokQueue(d.id),c=busyFor(d.id),nx=nextFor(d.id),g=s=>q.filter(b=>b.status==s),h=g('Hadir'),bl=g('Terjadwal'),sk=g('Dilewati'),se=q.filter(b=>['Selesai','Tidak hadir'].includes(b.status));
+  const blok=(t,k,l)=>l.length?`<h3 class="sub">${t}<em>${k||l.length}</em></h3>${tabel(l)}`:'';
+  const btn=!c?(nx?`<button class="btn lg" data-act="calldok" data-id="${d.id}">Panggil ${nx.queue}</button>`:'')
+   :c.status=='Dipanggil'?`<button class="btn lg alt" data-act="skip" data-id="${c.id}">Tidak muncul</button><button class="btn lg" data-act="mulai" data-id="${c.id}">Mulai periksa</button>`
+   :nx?`<button class="btn lg alt" data-act="beres" data-id="${c.id}">Selesai saja</button><button class="btn lg" data-act="beresnext" data-id="${c.id}">Selesai, panggil ${nx.queue}</button>`:`<button class="btn lg" data-act="beres" data-id="${c.id}">Selesai</button>`;
+  return `<div class="rh"><div style="display:flex;gap:16px;align-items:center">${foto(d.id)}<div><h2>${esc(d.nama)}</h2><div class="sm">${poli(d.poli).nama}, ${jamPraktik(d)}</div></div></div>
+   <label class="sm" style="display:flex;align-items:center;gap:8px">Kedatangan dokter<select class="inp s" style="width:auto" id="telat" data-telat="${d.id}">${[[0,'Tepat waktu'],[15,'Terlambat 15 menit'],[30,'Terlambat 30 menit'],[60,'Terlambat 60 menit']].map(([v,l])=>`<option value="${v}" ${telat(d.id)==v?'selected':''}>${l}</option>`).join('')}</select></label></div>
+  <div class="kini"><div class="no ${c?'':'off'}">${c?c.queue:poli(d.poli).pre+'-000'}</div><div class="who">${c?`<b>${esc(c.nama)}</b>${LABEL[c.status][0]}, booking ${ft(c.time)}, ${c.penjamin}`:nx?`<b>Ruang periksa kosong</b>Berikutnya ${esc(nx.nama)}, booking ${ft(nx.time)}`:`<b>Ruang periksa kosong</b>${bl.length?'Belum ada pasien yang check-in':'Tidak ada pasien tersisa'}`}</div><div class="do">${btn}</div></div>
+  ${blok('Dilewati','',sk)}${blok('Menunggu',`${h.length}, urut jam booking`,h)}${blok('Belum datang','',bl)}
+  ${se.length?`<details style="margin-top:24px"><summary class="lnk" style="cursor:pointer">Sudah selesai (${se.length})</summary>${tabel(se)}</details>`:''}${q.length?'':'<p class="sec">Belum ada pasien untuk dokter ini hari ini.</p>'}`}
+
+function bookmasuk(){const q=S.cari.toLowerCase().trim(),bsk=geser(DB.today,1);
+  const l=DB.bookings.filter(b=>b.date>=DB.today&&(S.tglBk=='all'||(S.tglBk=='today'?b.date==DB.today:b.date==bsk))&&(!q||(b.nama+' '+b.id+' '+b.queue+' '+dok(b.dokterId).nama).toLowerCase().includes(q))).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time)||byOrder(a,b));
+  return `${head('Daftar booking','Dari web, WhatsApp, telepon, dan pasien yang datang langsung, dalam satu daftar.')}
+  <div class="alat">${cariInp('sq','Cari nama, kode, atau dokter',S.cari)}<select class="inp" id="tglbk" aria-label="Tanggal">${[['all','Semua tanggal'],['today','Hari ini'],['besok','Besok']].map(([v,t])=>`<option value="${v}" ${S.tglBk==v?'selected':''}>${t}</option>`).join('')}</select><span class="sm mut">${l.length} booking</span></div>
+  <div class="lembar gulir">${l.length?`<table class="tb tbb" style="min-width:860px"><thead><tr><th>Jadwal</th><th>Nomor</th><th>Pasien</th><th>Dokter</th><th>Penjamin</th><th>Lewat</th><th>Status</th></tr></thead><tbody>${l.slice(0,S.lim).map(b=>`<tr><td class="nw">${rel(b.date)}, ${ft(b.time)}</td><td class="q">${b.queue}</td><td><b>${esc(b.nama)}</b><small>${b.id}</small></td><td>${esc(pendek(dok(b.dokterId).nama))}<small>${poli(b.poli).nama}</small></td><td>${b.penjamin}</td><td>${b.channel}</td><td>${st(b)}</td></tr>`).join('')}</tbody></table>`:'<div class="kosongan">Tidak ada booking yang cocok.</div>'}</div>${l.length>S.lim?`<button class="btn alt" style="margin-top:16px" data-act="lagi">Tampilkan ${Math.min(40,l.length-S.lim)} lagi</button>`:''}`}
+
+function jadwal(){const f=S.jadPoli;return `${head('Jadwal dokter','Hari yang dibuka di sini langsung bisa dipilih pasien di halaman booking.')}
+  ${tabPoli('jpoli',f)}<div class="lembar gulir"><table class="tb hari" style="min-width:820px"><thead><tr><th>Dokter</th>${URUTHARI.map(x=>`<th>${HARI[x].slice(0,3)}</th>`).join('')}<th style="text-align:right">Jam praktik</th></tr></thead><tbody>${DB.dok.filter(d=>f=='all'||d.poli==f).map(d=>`<tr><td><b>${esc(d.nama)}</b><small>${poli(d.poli).nama}</small></td>${URUTHARI.map(x=>{const y=d.hari.includes(x);return `<td data-h="${HARI[x].slice(0,3)}"><button class="tg" id="tg${d.id}_${x}" data-act="togday" data-id="${d.id}" data-v="${x}" aria-pressed="${y}" aria-label="${esc(pendek(d.nama))}, ${HARI[x]}">${ic(y?'check':'dash')}</button></td>`}).join('')}<td class="nw" style="text-align:right">${jamPraktik(d)}</td></tr>`).join('')}</tbody></table></div><p class="xs mut" style="margin-top:12px">Kuota ${CAP} pasien per slot. Panjang slot mengikuti poli, misalnya Kebidanan & Kandungan ${poli('OBG').waktu} menit.</p>`}
+
+const lewatSLA=t=>t.status!='Selesai'&&t.umur>=2,umur=t=>t.umur?t.umur+' hari lalu':'Hari ini';
+function inbox(id){const u={Baru:0,Diproses:1,Selesai:2},l=[...DB.tickets].sort((a,b)=>u[a.status]-u[b.status]||b.umur-a.umur),t=l.find(x=>x.id==id)||l[0];
+  return `${head('Keluhan',`${l.filter(x=>x.status!='Selesai').length} tiket terbuka, ${l.filter(lewatSLA).length} melewati target balasan 1 × 24 jam.`)}
+  <div class="surat ${id?'buka':''}"><ul>${l.map(x=>`<li><a href="#/staf/keluhan/${x.id}" ${x.id==t.id?'aria-current="true"':''}><div class="t"><span>${x.id}</span><span ${lewatSLA(x)?'style="color:var(--bad)"':''}>${umur(x)}</span></div><div class="p">${esc(x.pesan)}</div>${stT(x)}</a></li>`).join('')}</ul>
+  <div class="bacaan"><a class="lnk hanya-hp" href="#/staf/keluhan" style="margin-bottom:8px">${ic('back')}Semua keluhan</a><div class="rh"><div><h2>${esc(t.kat)}</h2><div class="sm">${t.id}, ${esc(t.nama)}${t.kontak?`, ${esc(t.kontak)}`:''}, ${umur(t).toLowerCase()}</div></div>${stT(t)}</div>
+  ${lewatSLA(t)?`<div class="ket b" style="margin-top:16px">${ic('clock')}<span>Melewati target balasan 1 × 24 jam.</span></div>`:''}<p class="psn">${esc(t.pesan)}</p>
+  ${t.balasan.map(r=>`<div class="gel" style="margin-bottom:12px">${esc(r)}</div>`).join('')}
+  ${t.status=='Selesai'?'<p class="sm mut">Tiket ini sudah ditutup.</p>':`<form data-form="balas" data-id="${t.id}" style="max-width:600px;margin-top:20px"><div class="f"><label for="rb">Balasan ke pasien</label><textarea class="inp" id="rb" rows="4"></textarea><div class="bantu">${t.kontak?'Dikirim lewat WhatsApp dan tampil di halaman lacak tiket':'Pasien tidak meninggalkan nomor, balasan hanya tampil di halaman lacak tiket'}</div></div><div class="acts"><button class="btn">Kirim balasan</button><button class="btn alt" name="tutup" value="1">Kirim dan tutup tiket</button>${t.status=='Baru'?`<button type="button" class="lnk" data-act="proses" data-id="${t.id}">Tandai sedang diproses</button>`:''}</div></form>`}</div></div>`}
+
+const waLog=()=>`${head('Log WhatsApp','Pesan otomatis ke pasien. Ini simulasi, belum terhubung ke WhatsApp Business.')}<div class="lembar log">${DB.wa.map(w=>`<details><summary><span class="mut">${ft(w.t)}</span><span><b style="font-weight:500">${esc(w.to)}</b></span><span>${esc(w.type)}</span><span class="sec">${esc(w.text.replace(/^RSIA Pasutri Bogor\n/,''))}</span>${ic('arr')}</summary><div class="gel">${esc(w.text)}</div></details>`).join('')||'<div class="kosongan">Belum ada pesan hari ini.</div>'}</div>`;
+const auditView=()=>`${head('Jejak aktivitas','Siapa dipanggil, dilewati, atau didahulukan, beserta alasannya. Dipakai saat ada keluhan nomor terlewat.')}<div class="lembar">${DB.audit.length?`<table class="tb"><thead><tr><th style="width:72px">Jam</th><th style="width:200px">Tindakan</th><th>Rincian</th></tr></thead><tbody>${DB.audit.map(a=>`<tr><td class="mut">${ft(a.t)}</td><td><b>${esc(a.aksi)}</b></td><td>${esc(a.detail)}</td></tr>`).join('')}</tbody></table>`:'<div class="kosongan">Belum ada aktivitas hari ini.</div>'}</div>`;
+
+/* ============ MANAJEMEN ============ */
+function dash(){const R=S.range,ambilP=(a,b)=>DB.bookings.filter(x=>x.date>=geser(DB.today,-a)&&x.date<=geser(DB.today,-b)&&x.status!='Batal');
+  const hit=L=>{const s=L.filter(b=>b.status=='Selesai'&&b.wait),ab=L.filter(b=>b.status=='Tidak hadir').length,f=L.filter(b=>b.status=='Selesai').length+ab;return{n:L.length,absen:f?ab/f*100:0,tunggu:s.length?s.reduce((a,b)=>a+b.wait,0)/s.length:0}};
+  const L=ambilP(R,1),A=hit(L),Z=hit(ambilP(2*R,R+1)),lalu=`${R} hari sebelumnya`;
+  const beda=(a,z,sat,naik,turun)=>{const x=Math.round(a)-Math.round(z);return x?`${Math.abs(x)}${sat} ${x>0?naik:turun} dari ${lalu}`:`Sama dengan ${lalu}`};
+  const open=DB.tickets.filter(t=>t.status!='Selesai').length,late=DB.tickets.filter(lewatSLA).length;
+  const per=POLI.map(p=>{const l=L.filter(b=>b.poli==p.id),h=hit(l),w=l.filter(b=>b.wait).map(b=>b.wait);return{p,...h,max:Math.max(0,...w)}}).filter(x=>x.n).sort((a,b)=>b.tunggu-a.tunggu),top=per[0];
+  const mx=Math.max(60,Math.ceil(top.tunggu/30)*30),ticks=[];for(let i=0;i<=mx;i+=30)ticks.push(i);
+  const hari=[];for(let i=R;i>=1;i--){const s=geser(DB.today,-i);hari.push([s,DB.bookings.filter(b=>b.date==s&&b.status!='Batal').length])}
+  const mh=Math.max(...hari.map(x=>x[1]),1),puncak=hari.find(x=>x[1]==mh)[0];
+  const by=(arr,f)=>{const m={};arr.forEach(x=>{const k=f(x);m[k]=(m[k]||0)+1});return Object.entries(m).sort((a,b)=>b[1]-a[1])};
+  const pk=(e,persen)=>{const t=e.reduce((a,b)=>a+b[1],0),m=e[0]?.[1]||1;return `<ul class="pk">${e.map(([k,v])=>`<li><span>${k}</span><span>${persen?Math.round(v/t*100)+'%':v}</span><span class="g"><i style="width:${v/m*100}%"></i></span></li>`).join('')}</ul>`};
+  const dl={};DB.delays.filter(x=>x.date>=geser(DB.today,-R)).forEach(x=>(dl[x.dokterId]=dl[x.dokterId]||[]).push(x.min));
+  const dr=Object.entries(dl).sort((a,b)=>b[1].length-a[1].length||b[1][0]-a[1][0]);
+  return `${head('Ringkasan layanan',`${fDs(geser(DB.today,-R))} sampai ${fDs(geser(DB.today,-1))}. Semua angka di halaman ini data contoh.`,`<div class="tt" style="margin:0" role="group" aria-label="Periode">${[7,14].map(r=>`<button data-act="range" data-v="${r}" aria-pressed="${R==r}">${r} hari</button>`).join('')}</div>`)}
+  <dl class="stat"><div><dt>Kunjungan</dt><dd class="v">${A.n}</dd><dd class="d">${beda(A.n,Z.n,'','lebih banyak','lebih sedikit')}</dd></div>
+  <div><dt>Rata-rata waktu tunggu</dt><dd class="v">${Math.round(A.tunggu)} <small>menit</small></dd><dd class="d ${A.tunggu>TARGET.tunggu?'no':''}">${A.tunggu>TARGET.tunggu?'Di atas':'Sesuai'} target ${TARGET.tunggu} menit</dd></div>
+  <div><dt>Pasien tidak hadir</dt><dd class="v">${Math.round(A.absen)}%</dd><dd class="d ${Math.round(A.absen)>TARGET.absen?'no':''}">${Math.round(A.absen)>TARGET.absen?'Di atas':'Sesuai'} target ${TARGET.absen}%</dd></div>
+  <div><dt>Keluhan terbuka</dt><dd class="v">${open}</dd><dd class="d ${late?'no':''}">${late} melewati target 24 jam</dd></div></dl>
+  <div class="dg"><section class="kt2 w2"><h2>Pasien ${top.p.nama} menunggu paling lama</h2><p>Rata-rata menit dari check-in sampai diperiksa, per poli</p>
+   <div class="bar"><div class="ruangsumbu" aria-hidden="true">${ticks.filter(t=>t!=30).map(t=>`<div class="ax" style="left:${t/mx*100}%"><span>${t}</span></div>`).join('')}<div class="ax tgt" style="left:${30/mx*100}%"><span>Target 30</span></div></div>
+   ${per.map((x,i)=>`<div class="lb">${x.p.nama}</div><div class="tr ${i?'':'top'}" tabindex="0" data-tip="${x.p.nama}\nRata-rata ${Math.round(x.tunggu)} menit, terlama ${x.max} menit\n${x.n} kunjungan" style="padding-right:64px"><i style="width:${x.tunggu/mx*100}%"></i><b>${Math.round(x.tunggu)}</b></div>`).join('')}<div class="kaki"></div></div></section>
+  <section class="kt2"><h2>Dokter terlambat</h2><p>Dicatat petugas saat dokter belum datang</p>${dr.length?`<table class="tb"><thead><tr><th>Dokter</th><th class="r" style="padding-right:12px">Kejadian</th><th class="r">Rata-rata</th></tr></thead><tbody>${dr.map(([i,a])=>`<tr><td>${esc(pendek(dok(i).nama))}</td><td class="r" style="padding-right:12px">${a.length}</td><td class="r nw">${Math.round(a.reduce((x,y)=>x+y,0)/a.length)} menit</td></tr>`).join('')}</tbody></table>`:'<p>Tidak ada catatan pada periode ini.</p>'}<p class="xs mut" style="margin:16px 0 0">${L.filter(b=>b.skips).length} pasien pernah dilewati pada periode ini.</p></section>
+  <section class="kt2 w2 gulir"><h2 style="margin-bottom:12px">Rincian per poli</h2><table class="tb" style="min-width:480px"><thead><tr><th>Poli</th><th class="r" style="padding-right:12px">Kunjungan</th><th class="r" style="padding-right:12px">Tunggu rata-rata</th><th class="r" style="padding-right:12px">Terlama</th><th class="r">Tidak hadir</th></tr></thead><tbody>${[...per].sort((a,b)=>b.n-a.n).map(x=>`<tr><td><b>${x.p.nama}</b></td><td class="r" style="padding-right:12px">${x.n}</td><td class="r" style="padding-right:12px">${Math.round(x.tunggu)} menit</td><td class="r" style="padding-right:12px">${x.max} menit</td><td class="r">${Math.round(x.absen)}%</td></tr>`).join('')}</tbody></table></section>
+  <section class="kt2"><h2>Mendaftar lewat</h2><p>Bagian dari semua kunjungan</p>${pk(by(L,b=>b.channel),1)}<h2 style="margin-top:24px;margin-bottom:8px">Penjamin</h2>${pk(by(L,b=>b.penjamin),1)}</section>
+  <section class="kt2 w2 kf2"><h2>Kunjungan per hari</h2><p>Terbanyak ${fDs(puncak)}, ${mh} kunjungan. Poli tutup hari Minggu</p><div class="kol">${hari.map(([s,n])=>`<div class="${s==puncak?'on':''}" tabindex="0" data-tip="${fD(s)}\n${n?n+' kunjungan':'Poli tutup'}"><b>${n||''}</b><i style="height:calc(${(n/mh).toFixed(3)} * (100% - 56px))"></i><span>${R==7?HARI[tgl(s).getDay()].slice(0,3)+' ':''}${tgl(s).getDate()}</span></div>`).join('')}</div></section>
+  <section class="kt2"><h2>Isi keluhan</h2><p>Jumlah tiket menurut kategori</p>${pk(by(DB.tickets,t=>t.kat))}</section></div>`}
+/* ============ KERANGKA DAN RUTE ============ */
+const NAVP=[['#/dokter','Jadwal dokter'],['#/antrean','Antrean hari ini'],['#/cek','Booking saya'],['#/masukan','Masukan']];
+const NAVA={staf:[['antrean','Antrean hari ini','list'],['booking','Daftar booking','clip'],['jadwal','Jadwal dokter','cal'],['keluhan','Keluhan','inbox'],['wa','Log WhatsApp','send'],['jejak','Jejak aktivitas','log']],manajemen:[['ringkasan','Ringkasan layanan','chart']]};
+const rute=()=>location.hash.replace(/^#\/?/,'').split('/').map(decodeURIComponent);
+const go=h=>{if(location.hash==h)render(true);else location.hash=h};
+const ganti=h=>{history.replaceState(null,'',h);render(true)};
+const peran=r=>r=='staf'||r=='manajemen'?r:'pasien';
+
+function halaman(){const [a,b,c]=rute(),B=S.book;
+  if(a=='staf')return {html:({antrean:()=>antrean(c),booking:bookmasuk,jadwal,keluhan:()=>inbox(c),wa:waLog,jejak:auditView}[b]||antrean)(),nav:b||'antrean',judul:'Staf pendaftaran'};
+  if(a=='manajemen')return {html:dash(),nav:'ringkasan',judul:'Manajemen'};
+  if(a=='tv')return {html:tv(),judul:'Layar antrean',tv:1};
+  if(a=='booking'){
+    if(b=='selesai'){const h=selesai();if(h)return{html:h,judul:'Booking tersimpan'}}
+    if(B.done){S.book={f:{}};return halaman()}
+    let k=['jadwal','data','periksa'].includes(b)?b:'dokter';
+    if(k!='dokter'&&!B.dok)k='dokter';
+    if(['data','periksa'].includes(k)&&!B.time)k='jadwal';
+    if(k=='periksa'&&!B.ubah&&Object.keys(validate(B.f)).length)k='data';
+    if(k=='data'){B.f.untuk=B.f.untuk||(B.poli=='ANK'?'anak':'sendiri');B.f.penjamin=B.f.penjamin||'Umum'}
+    if(b!=k)history.replaceState(null,'','#/booking/'+k);
+    return{html:booking(k),judul:'Booking dokter',fokus:k!='dokter'}}
+  const v={dokter:[dokterView,'Jadwal dokter','#/dokter'],antrean:[antreanPub,'Antrean hari ini','#/antrean'],cek:[()=>cek(b?.toUpperCase()),'Booking saya','#/cek'],masukan:[()=>masukan(b?.toUpperCase()),'Masukan','#/masukan']}[a];
+  return v?{html:v[0](),judul:v[1],nav:v[2]}:{html:beranda(),nav:'#/'}}
+
+// Pudarkan tepi kanan tab selama masih ada pilihan yang belum terlihat
+const tepi=e=>e.classList.toggle('lebih',e.scrollLeft+e.clientWidth<e.scrollWidth-4);
+let ruteLama=null;
+function render(pindah){
+  const ae=document.activeElement,sel=ae&&ae!=document.body?(ae.id?'#'+CSS.escape(ae.id):ae.dataset?.act?`[data-act="${ae.dataset.act}"]${ae.dataset.id?`[data-id="${ae.dataset.id}"]`:''}${ae.dataset.v?`[data-v="${ae.dataset.v}"]`:''}`:null):null;
+  const pos=ae&&'selectionStart' in ae&&ae.type!='date'?(()=>{try{return ae.selectionStart}catch{}})():null;
+  const gulir=[...document.querySelectorAll('.tt,.tgl,.kerja>nav,.gulir')].map(e=>e.scrollLeft);
+  const [a]=rute(),r=peran(a),H=halaman(),root=document.getElementById('root');
+  const kini=location.hash;pindah=pindah||kini!=ruteLama;const awal=ruteLama===null;
+  if(!H.tv)S.dari=kini||'#/';
+  document.title=(H.judul?H.judul+' · ':'')+'RSIA Pasutri Bogor';
+  document.body.className=(H.tv?'':r=='manajemen'||r=='pasien'||r=='staf'?'ada-tab':'')+(H.fokus?' fokus':'');
+  const strip=H.tv?'':`<div class="strip"><div><p>Prototipe konsep, bukan sistem resmi. Semua data contoh. Jam simulasi <span data-jam>${ft(nowHM())}</span></p><nav class="roles" aria-label="Lihat sebagai">${[['pasien','#/','Pasien'],['staf','#/staf/antrean','Staf pendaftaran'],['manajemen','#/manajemen/ringkasan','Manajemen']].map(([k,h,l])=>`<a href="${h}" ${r==k?'aria-current="true"':''}>${l}</a>`).join('')}</nav><button data-act="tanyaulang">Ulang demo</button></div></div>`;
+  if(H.tv)root.innerHTML=H.html;
+  else if(r=='pasien'){const cur=h=>H.nav==h?'aria-current="page"':'';
+    root.innerHTML=`${strip}<header class="site"><div class="wrap"><a class="logo" href="#/">${MARK}RSIA Pasutri Bogor</a><nav aria-label="Menu utama">${NAVP.map(([h,l])=>`<a href="${h}" ${cur(h)}>${l}</a>`).join('')}</nav><button class="lnk" data-act="igd">${ic('phone')}IGD 24 jam</button><a class="btn" href="#/booking">Booking dokter</a></div></header>
+    <main class="${pindah&&!awal?'masuk':''}">${H.html}</main>
+    <footer class="foot"><div class="wrap"><div><h3>RSIA Pasutri Bogor</h3><p>${RS.alamat}</p><p>Pendaftaran ${RS.telp}</p></div><div><h3>Layanan</h3><ul><li><a href="#/booking">Booking dokter</a></li><li><a href="#/cek">Ubah atau batalkan booking</a></li><li><a href="#/antrean">Antrean hari ini</a></li></ul></div><div><h3>Bantuan</h3><ul><li><button data-act="igd">Gawat darurat 24 jam</button></li><li><a href="#/masukan">Keluhan dan masukan</a></li></ul></div><p class="src">Prototipe konsep buatan Raditya Widhiatmoko, bukan sistem resmi rumah sakit. Nama dokter, jadwal, pasien, kontak, dan angka adalah data contoh.</p></div></footer>
+    <nav class="tabs" aria-label="Menu bawah">${[['#/','Beranda','home'],['#/dokter','Dokter','doc'],['#/booking','Booking','cal'],['#/antrean','Antrean','list'],['#/cek','Booking saya','karcis']].map(([h,l,i])=>`<a href="${h}" ${a=='booking'&&h=='#/booking'?'aria-current="page"':cur(h)}>${ic(i)}${l}</a>`).join('')}</nav>`}
+  else{const N=NAVA[r],em={antrean:todayQ().filter(b=>b.status=='Hadir').length,keluhan:DB.tickets.filter(t=>t.status!='Selesai').length};
+    root.innerHTML=`${strip}<div class="app"><aside class="side"><a class="logo" href="#/${r}/${N[0][0]}">${MARK}RSIA Pasutri</a><nav aria-label="Menu">${N.map(([k,l,i])=>`<a href="#/${r}/${k}" ${H.nav==k?'aria-current="page"':''}>${ic(i)}<span>${l}</span>${r=='staf'&&em[k]?`<em>${em[k]}</em>`:''}</a>`).join('')}</nav><div class="bawah">${r=='staf'?`<a class="lnk" href="#/tv" target="_blank" rel="noopener">${ic('tv')}Buka layar TV</a>`:''}<p class="mut" style="margin-top:4px">Masuk sebagai ${r=='staf'?'staf pendaftaran':'manajemen'}</p></div></aside><main class="isi ${pindah&&!awal?'masuk':''}">${H.html}</main></div>
+    <nav class="tabs" aria-label="Menu bawah">${(r=='staf'?[N[0],N[1],N[3]]:N).map(([k,l,i])=>`<a href="#/${r}/${k}" ${H.nav==k?'aria-current="page"':''}>${ic(i)}${l.replace(' hari ini','').replace('Daftar b','B').replace(' layanan','')}</a>`).join('')}${r=='staf'?`<button data-act="menu">${ic('menu')}Lainnya</button>`:''}</nav>`}
+  ruteLama=kini;saveS();
+  if(pindah&&!awal){scrollTo(0,0);document.querySelector('#root h1')?.focus({preventScroll:true})}
+  else{document.querySelectorAll('.tt,.tgl,.kerja>nav,.gulir').forEach((e,i)=>{if(gulir[i])e.scrollLeft=gulir[i]});
+    if(sel){const e=document.querySelector('#root '+sel);if(e){e.focus({preventScroll:true});if(pos!=null)try{e.setSelectionRange(pos,pos)}catch{}}}}
+  document.querySelectorAll('.tt [aria-pressed=true],.kerja>nav [aria-current]').forEach(e=>{const p=e.parentElement;if(p.scrollWidth>p.clientWidth&&(e.offsetLeft+e.offsetWidth>p.scrollLeft+p.clientWidth||e.offsetLeft<p.scrollLeft))p.scrollLeft=e.offsetLeft-20});
+  document.querySelectorAll('.tt').forEach(tepi);
+}
+
+/* ============ DIALOG, PEMBERITAHUAN ============ */
+const dlg=document.getElementById('dlg');
+const dialog=h=>{dlg.innerHTML=h;if(!dlg.open)dlg.showModal()},tutup=()=>dlg.open&&dlg.close();
+const tanya=(t,p,ya,act,id='',batal='Tidak jadi',c='bad')=>dialog(`<div><h2>${t}</h2><p>${p}</p><div class="dak"><button class="btn alt" data-act="tutup" autofocus>${batal}</button><button class="btn ${c}" data-act="${act}" data-v="${id}">${ya}</button></div></div>`);
+dlg.addEventListener('click',e=>{if(e.target==dlg)tutup()});
+let tT,urung=null;
+function toast(m,balik){const t=document.getElementById('toast');urung=balik||null;t.innerHTML=`<span>${esc(m)}</span>${balik?'<button data-act="urung">Urungkan</button>':''}`;t.hidden=false;clearTimeout(tT);tT=setTimeout(()=>{t.hidden=true;urung=null},balik?6000:3500)}
+// Jalankan perubahan data, simpan, dan sediakan "Urungkan"
+function ubah(fn,urungkan=true){const lama=JSON.stringify(DB),m=fn();save();render();if(typeof m=='string')toast(m,urungkan?lama:null)}
+
+/* ============ TINDAKAN ============ */
+const setErr=(id,m)=>{const e=document.getElementById('e_'+id),i=document.getElementById('f_'+id)||document.getElementById(id);if(e)e.textContent=m||'';if(i)m?i.setAttribute('aria-invalid','true'):i.removeAttribute('aria-invalid')};
+const pilihDok=v=>{const d=dok(v),B=S.book,n=terdekat(d);const f=B.done?{}:B.f;S.book={f,poli:d.poli,dok:d.id,date:n?.date,time:null};if(f.untuk&&!f.nama)delete f.untuk;go('#/booking/jadwal')};
+function panggil(b){const c=busyFor(b.dokterId);if(c)return toast(`${c.queue} masih ${LABEL[c.status][0].toLowerCase()}. Selesaikan dulu sebelum memanggil nomor lain`);
+  const n=nextFor(b.dokterId);
+  if(b.status=='Hadir'&&n&&n.id!=b.id)return dialog(`<form data-form="alasan" data-id="${b.id}"><h2>Dahulukan ${b.queue}?</h2><p>Urutan berikutnya sebenarnya ${n.queue}, ${esc(n.nama)}, booking ${ft(n.time)}. Alasannya dicatat di Jejak aktivitas.</p><div class="f"><label for="al">Alasan</label><input class="inp" id="al" autocomplete="off" autofocus>${errHtml('al')}<div class="bantu">Misalnya kondisi mendesak atau permintaan dokter</div></div><div class="dak"><button type="button" class="btn alt" data-act="tutup">Tidak jadi</button><button class="btn">Panggil ${b.queue}</button></div></form>`);
+  ubah(()=>{setStatus(b.id,'Dipanggil');return b.queue+' dipanggil'})}
+const ACT={
+ tutup,
+ urung(){if(urung){DB=JSON.parse(urung);urung=null;save();document.getElementById('toast').hidden=true;render()}},
+ igd(){dialog(`<div><h2>IGD buka 24 jam</h2><p>Untuk keadaan darurat atau persalinan, langsung datang. Tidak perlu booking.</p><dl class="tinjau" style="margin:0"><div style="grid-template-columns:80px 1fr"><dt>Telepon</dt><dd><b style="font-size:22px">${RS.igd}</b></dd></div><div style="grid-template-columns:80px 1fr"><dt>Alamat</dt><dd>${RS.alamat}</dd></div></dl><p class="xs mut" style="margin:12px 0 0">Di prototipe ini nomor tidak langsung menelepon.</p><div class="dak"><button class="btn" data-act="tutup" autofocus>Tutup</button></div></div>`)},
+ tanyaulang(){tanya('Ulang demo dari awal?','Booking, antrean, dan keluhan yang Anda buat di browser ini dihapus, lalu data contoh disiapkan lagi mulai pukul 10.20.','Ulang demo','ulang','','Tidak jadi','')},
+ ulang(){tutup();buatData();Object.assign(S,{book:{f:{}},poli:'all',q:'',buka:[],kode:'',cekErr:null,mk:{},cari:'',tglBk:'all',lim:40});go('#/');toast('Data contoh sudah disiapkan ulang')},
+ kepoli(e,v){S.poli=v;S.q='';if(S.book.done||S.book.ubah)S.book={f:{}};go('#/booking/dokter')},
+ pickdok(e,v){pilihDok(v)},
+ fpoli(e,v){S.poli=v;render()},jpoli(e,v){S.jadPoli=v;render()},
+ bersih(){S.q='';S.poli='all';render()},
+ ke(e,v){v=='batal'?ACT.bataluubah():go('#/booking/'+v)},
+ bdate(e,v){S.book.date=v;S.book.time=null;render()},
+ btime(e,v){S.book.time=v;render()},
+ isicontoh(){const f=S.book.f,u=f.untuk,p=f.penjamin;Object.assign(f,{nama:u=='anak'?'Kirana Azzahra':'Dewi Lestari',nik:u=='anak'?'3271056203210004':'3271054507920003',lahir:u=='anak'?'2021-03-22':'1992-07-05',wa:'081234567890',pj:u=='sendiri'?'':u=='anak'?'Dewi Lestari':'Rizky Pratama',hub:u=='lain'?'Istri':'',noBpjs:p=='BPJS'?'0001234567890':'',rujukan:p=='BPJS'?'0123R0011026K000045':'',asuransi:p=='Asuransi'?'Prudential':'',polis:p=='Asuransi'?'PRU-20418836':''});S.book.err=null;render()},
+ tovalid(){const B=S.book;B.err=validate(B.f);const k=Object.keys(B.err);if(!k.length){B.err=null;return go('#/booking/periksa')}render();const e=document.querySelector('[aria-invalid=true]');e?.focus();e?.scrollIntoView({block:'center'})},
+ confirm(){const B=S.book,f=B.f;if(!f.setuju){B.err={setuju:'Centang persetujuan ini untuk melanjutkan'};render();return document.getElementById('setuju').focus()}
+  const dup=DB.bookings.find(b=>b.nik==f.nik&&b.dokterId==B.dok&&b.date==B.date&&['Terjadwal','Hadir'].includes(b.status));
+  if(dup)return dialog(`<div><h2>Pasien ini sudah punya booking</h2><p>NIK yang sama sudah terdaftar ke ${esc(pendek(dok(B.dok).nama))} pada ${fDs(dup.date)}, pukul ${ft(dup.time)}, dengan nomor ${dup.queue}. Untuk ganti jam, ubah booking tersebut.</p><div class="dak"><button class="btn alt" data-act="tutup">Tutup</button><button class="btn" data-act="kecek">Cari booking</button></div></div>`);
+  if(sisa(dok(B.dok),B.date,B.time)<1){B.time=null;go('#/booking/jadwal');return toast('Jam itu baru saja terisi. Pilih jam lain')}
+  const b=mkBooking({nama:f.nama.trim(),nik:f.nik,wa:f.wa,date:B.date,time:B.time,dokterId:B.dok,poli:B.poli,penjamin:f.penjamin,channel:'Web',queue:nextQ(B.poli,B.date)});
+  DB.bookings.push(b);DB.milik.unshift(b.id);S.buka.push(b.id);sendWA(b.nama,waText(b),'Konfirmasi');save();S.book={f:{},done:b.id};ganti('#/booking/selesai')},
+ newbook(){S.book={f:{}};S.poli='all'},
+ kecek(){tutup();go('#/cek')},
+ contohcek(e,v){S.buka.push(v);go('#/cek/'+v)},
+ tanyabatal(e,v){const b=bk(v);tanya('Batalkan booking ini?',`${esc(b.nama)}, ${esc(pendek(dok(b.dokterId).nama))}, ${fDs(b.date)} pukul ${ft(b.time)}. Nomor ${b.queue} tidak bisa dipakai lagi. Kalau hanya ingin ganti waktu, pilih Ubah jadwal.`,'Batalkan booking','cancel',v,'Tetap simpan')},
+ cancel(e,v){tutup();const b=bk(v);b.status='Batal';sendWA(b.nama,`Booking ${b.id} dibatalkan sesuai permintaan Anda.`,'Pembatalan');save();render(true)},
+ resched(e,v){const b=bk(v);S.book={f:{},poli:b.poli,dok:b.dokterId,date:b.date,time:b.time,ubah:b.id};go('#/booking/jadwal')},
+ bataluubah(){const v=S.book.ubah;S.book={f:{}};go('#/cek/'+v)},
+ simpanubah(){const B=S.book,b=bk(B.ubah);if(sisa(dok(B.dok),B.date,B.time,b.id)<1){B.time=null;go('#/booking/jadwal');return toast('Jam itu baru saja terisi. Pilih jam lain')}
+  if(b.date!=B.date)b.queue=nextQ(b.poli,B.date);b.date=B.date;b.time=B.time;sendWA(b.nama,waText(b,'Jadwal Anda sudah diubah.'),'Jadwal diubah');save();S.book={f:{},done:b.id,diubah:true};ganti('#/booking/selesai')},
+ mkbaru(){S.mk={};go('#/masukan')},
+ menu(){dialog(`<div><h2 style="margin-bottom:12px">Menu staf</h2><ul class="baris">${NAVA.staf.map(([k,l,i])=>`<li><a class="lnk" style="width:100%;height:52px;font-size:16px;gap:12px" href="#/staf/${k}">${ic(i)}${l}</a></li>`).join('')}<li><a class="lnk" style="width:100%;height:52px;font-size:16px;gap:12px" href="#/tv">${ic('tv')}Layar TV</a></li></ul></div>`)},
+ // staf
+ calldok(e){const n=nextFor(+e.dataset.id);n&&panggil(n)},
+ callrow(e){panggil(bk(e.dataset.id))},
+ hadir(e){const b=bk(e.dataset.id);ubah(()=>{setStatus(b.id,'Hadir');return `${b.nama} check-in dengan nomor ${b.queue}`})},
+ absen(e){const b=bk(e.dataset.id);ubah(()=>{setStatus(b.id,'Tidak hadir');return b.queue+' dicatat tidak hadir'})},
+ mulai(e){ubah(()=>{setStatus(e.dataset.id,'Dilayani')})},
+ beres(e){const b=bk(e.dataset.id);ubah(()=>{setStatus(b.id,'Selesai');return b.queue+' selesai'})},
+ beresnext(e){const b=bk(e.dataset.id);ubah(()=>{setStatus(b.id,'Selesai');const n=nextFor(b.dokterId);setStatus(n.id,'Dipanggil');return `${b.queue} selesai, ${n.queue} dipanggil`})},
+ skip(e){ubah(()=>lewati(e.dataset.id))},
+ hapuscari(){S.cari='';render()},lagi(){S.lim+=40;render()},
+ formlangsung(){const l=dokHariIni().filter(d=>men(d.jam[1])>nowMin()&&d.hari.includes(tgl(DB.today).getDay()));dialog(`<form data-form="langsung"><h2>Daftar pasien langsung</h2><p>Nomornya masuk ke urutan yang sama dengan booking online, dan pasien langsung tercatat hadir.</p><div class="f"><label for="wn">Nama pasien</label><input class="inp" id="wn" autocomplete="off" autofocus>${errHtml('wn')}</div><div class="f"><label for="wd">Dokter</label><select class="inp" id="wd">${l.map(d=>`<option value="${d.id}">${esc(pendek(d.nama))}, ${poli(d.poli).nama} (${jamPraktik(d)})</option>`).join('')}</select></div><div class="f"><label for="wp">Penjamin</label><select class="inp" id="wp"><option>Umum</option><option>BPJS</option><option>Asuransi</option></select></div><div class="dak"><button type="button" class="btn alt" data-act="tutup">Tidak jadi</button><button class="btn">Beri nomor antrean</button></div></form>`)},
+ togday(e,v){const d=dok(e.dataset.id),x=+v,y=d.hari.includes(x),n=DB.bookings.filter(b=>b.dokterId==d.id&&b.date>=DB.today&&b.status=='Terjadwal'&&tgl(b.date).getDay()==x).length;
+  ubah(()=>{d.hari=y?d.hari.filter(h=>h!=x):[...d.hari,x];return `${pendek(d.nama)}: ${HARI[x]} ${y?'ditutup'+(n?`. ${n} booking yang sudah ada tetap berlaku, hubungi pasiennya`:''):'dibuka untuk booking'}`})},
+ proses(e){const t=DB.tickets.find(x=>x.id==e.dataset.id);ubah(()=>{t.status='Diproses';return t.id+' sedang diproses'})},
+ range(e,v){S.range=+v;render()}
+};
+const FORM={
+ cari(){const id=document.getElementById('ck').value.trim().toUpperCase(),n=document.getElementById('cn').value.trim(),b=bk(id);S.kode=id;
+  if(b&&b.nik.slice(-4)==n){S.cekErr=null;S.buka.push(id);return go('#/cek/'+id)}
+  S.cekErr=!id||n.length!=4?'Isi kode booking dan 4 angka terakhir NIK pasien.':'Kode dan NIK tidak cocok. Periksa lagi kode di pesan WhatsApp Anda.';render()},
+ masukan(){const k=S.mk;k.kat=k.kat||KATK[0];k.err={};if((k.pesan||'').trim().length<10)k.err.pesan='Tulis sedikit lebih lengkap, minimal 10 huruf';if((k.wa||'').trim()&&!/^(08|\+?628)\d{7,11}$/.test(k.wa.replace(/[\s-]/g,'')))k.err.wa='Nomor WhatsApp belum benar, contoh 0812 3456 7890';
+  if(Object.keys(k.err).length){render();return document.querySelector('[aria-invalid=true]')?.focus()}
+  const t={id:'KLH-'+String(DB.tickets.length+1).padStart(3,'0'),kat:k.kat,pesan:k.pesan.trim(),nama:(k.nama||'').trim()||'Tanpa nama',kontak:(k.wa||'').trim(),status:'Baru',umur:0,balasan:[]};DB.tickets.push(t);save();S.mk={ok:t.id};render(true)},
+ lacak(){const v=document.getElementById('kt').value.trim().toUpperCase();if(v)go('#/masukan/'+encodeURIComponent(v))},
+ alasan(f){const v=f.querySelector('#al').value.trim();if(!v){setErr('al','Tulis alasannya dulu');return f.querySelector('#al').focus()}
+  const b=bk(f.dataset.id),n=nextFor(b.dokterId);tutup();ubah(()=>{logA('Didahulukan',`${b.queue} sebelum ${n.queue}. Alasan: ${v}`);setStatus(b.id,'Dipanggil');return b.queue+' dipanggil lebih dulu'})},
+ langsung(f){const nama=f.querySelector('#wn').value.trim();if(nama.length<3){setErr('wn','Isi nama pasien');return f.querySelector('#wn').focus()}
+  const d=dok(f.querySelector('#wd').value),s=slotsOf(d),t=s.find(x=>men(x)>=nowMin()&&sisa(d,DB.today,x)>0)||s[s.length-1];
+  const b=mkBooking({nama,date:DB.today,time:t,dokterId:d.id,poli:d.poli,channel:'Langsung',status:'Hadir',penjamin:f.querySelector('#wp').value,queue:nextQ(d.poli,DB.today)});
+  DB.bookings.push(b);logA('Daftar langsung',`${b.queue} · ${nama}`);save();S.cari='';
+  dialog(`<div><h2>${esc(nama)} terdaftar</h2><p>Sebutkan nomor ini ke pasien.</p>${karcis({...b,est:perkiraan(b)}).replace('class="karcis"','class="karcis" style="max-width:none"')}<div class="dak"><button class="btn" data-act="tutup" autofocus>Selesai</button></div></div>`);go('#/staf/antrean/'+d.id)},
+ balas(f,sub){const t=DB.tickets.find(x=>x.id==f.dataset.id),v=f.querySelector('#rb').value.trim();if(!v)return f.querySelector('#rb').focus();
+  ubah(()=>{t.balasan.push(v);t.status=sub?.name=='tutup'?'Selesai':'Diproses';if(t.kontak)sendWA(t.nama,v,'Balasan keluhan');return `Balasan ${t.id} terkirim`+(t.status=='Selesai'?' dan tiket ditutup':'')})}
+};
+
+document.addEventListener('click',e=>{const el=e.target.closest('[data-act]');if(el&&!el.disabled)ACT[el.dataset.act]?.(el,el.dataset.v);else if(e.target.closest('dialog a'))tutup()});
+document.addEventListener('submit',e=>{const f=e.target.closest('[data-form]');if(f){e.preventDefault();FORM[f.dataset.form](f,e.submitter)}});
+document.addEventListener('input',e=>{const t=e.target;
+  if(t.dataset.f){const k=t.dataset.f;if(['nik','noBpjs'].includes(k))t.value=t.value.replace(/\D/g,'');S.book.f[k]=t.value;if(t.hasAttribute('aria-invalid')){const m=periksa(k,S.book.f);if(!m){setErr(k);if(S.book.err)delete S.book.err[k]}}saveS()}
+  else if(t.dataset.m){S.mk[t.dataset.m]=t.value;saveS()}
+  else if(t.id=='dq'){S.q=t.value;document.getElementById('dlist').innerHTML=daftarDokter()}
+  else if(t.id=='sq'){S.cari=t.value;S.lim=40;render()}});
+document.addEventListener('change',e=>{const t=e.target;
+  if(t.dataset.r){S.book.f[t.dataset.r]=t.value;S.book.err=null;render()}
+  else if(t.id=='setuju'){S.book.f.setuju=t.checked;if(t.checked){S.book.err=null;setErr('setuju')}saveS()}
+  else if(t.id=='tglbk'){S.tglBk=t.value;S.lim=40;render()}
+  else if(t.dataset.telat)ubah(()=>setTelat(+t.dataset.telat,+t.value))});
+// Periksa isian saat pasien pindah kolom, bukan saat masih mengetik
+document.addEventListener('focusout',e=>{const t=e.target,k=t.dataset?.f;if(k&&CEK[k]&&t.value){const m=periksa(k,S.book.f);setErr(k,m);S.book.err=S.book.err||{};m?S.book.err[k]=m:delete S.book.err[k]}});
+document.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.id=='hs'&&e.target.value.trim()){S.q=e.target.value;S.poli='all';go('#/dokter')}});
+const tip=document.getElementById('tip');
+const tipAt=(el,x,y)=>{tip.textContent=el.dataset.tip;tip.classList.add('on');const r=tip.getBoundingClientRect();tip.style.transform=`translate(${Math.min(Math.max(8,x-r.width/2),innerWidth-r.width-8)}px,${Math.max(8,y-r.height-12)}px)`};
+document.addEventListener('pointermove',e=>{const el=e.target.closest?.('[data-tip]');el?tipAt(el,e.clientX,e.clientY):tip.classList.remove('on')});
+document.addEventListener('focusin',e=>{const el=e.target.closest?.('[data-tip]');if(el&&el.matches(':focus-visible')){const r=el.getBoundingClientRect();tipAt(el,r.left+r.width/2,r.top)}else tip.classList.remove('on')});
+document.addEventListener('scroll',e=>e.target.classList?.contains('tt')&&tepi(e.target),true);
+addEventListener('hashchange',()=>{tutup();S.cekErr=null;const [a,b]=rute(),k=a+'/'+b;if(render.k&&render.k!=k&&a=='staf')S.cari='';render.k=k;render()});
+// Jendela lain (misalnya Layar TV) ikut berubah saat staf memanggil nomor
+addEventListener('storage',e=>{if(e.key==KUNCI&&load())render()});
+setInterval(()=>{document.querySelectorAll('[data-jam]').forEach(e=>e.textContent=ft(nowHM()));if(['cek','antrean','tv'].includes(rute()[0])&&!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName||''))render()},20000);
+
+if(!load())buatData();
+render();
+</script>
+</body>
+</html>

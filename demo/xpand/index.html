@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Booking bengkel mobil Eropa di Pluit | Contoh untuk XPAND Europoint</title>
+<meta name="description" content="Contoh halaman booking: pilih mobil, layanan, dan jadwal, lalu kirim ke WhatsApp. Bukan situs resmi XPAND Europoint.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Booking bengkel mobil Eropa di Pluit">
+<meta property="og:description" content="Contoh halaman booking untuk XPAND Europoint: mobil, layanan, jadwal, lalu WhatsApp. Bukan situs resmi.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0d'/%3E%3Cpath d='M14 4h10L18 28H8z' fill='%23d10f18'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Font dimuat tanpa menahan halaman, supaya form tetap jalan saat sinyal lambat -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,800;1,800&family=Barlow:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,800;1,800&family=Barlow:wght@400;500;600&display=swap"></noscript>
+<link rel="preload" as="image" type="image/webp" href="foto/hero-2160.webp" imagesrcset="foto/hero-1080.webp 1080w, foto/hero-2160.webp 2160w" imagesizes="(min-width: 900px) min(1080px, 76vw), 100vw" fetchpriority="high">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+<p class="pemberitahuan"><b>Contoh</b> Bukan situs resmi XPAND Europoint</p>
+
+<header class="kepala">
+  <div class="wadah kepala-isi">
+  <a class="logo" href="index.html" aria-label="XPAND Europoint, halaman booking"><b>XPAND</b><span>EUROPOINT</span></a>
+  <nav aria-label="Menu utama">
+    <a href="#mobil" aria-current="page">Booking</a>
+    <a href="cek-garansi.html">Cek garansi</a>
+  </nav>
+  </div>
+</header>
+
+<noscript><p class="tanpa-js wadah">Halaman ini memerlukan JavaScript. Aktifkan dulu di browser Anda.</p></noscript>
+<main id="isi" tabindex="-1">
+  <div id="layar-beranda">
+    <section class="hero">
+      <div class="wadah hero-isi">
+        <div class="hero-teks naik">
+          <h1 tabindex="-1">Booking bengkel <em>mobil Eropa</em></h1>
+          <p>Pilih mobil, layanan, dan jadwal, lalu kirim ke WhatsApp XPAND di Pluit. Admin menerima data lengkap dan tinggal mengonfirmasi.</p>
+        </div>
+        <img class="hero-foto" src="foto/hero-2160.webp" srcset="foto/hero-1080.webp 1080w, foto/hero-2160.webp 2160w" sizes="(min-width: 900px) min(1080px, 76vw), 100vw" width="2160" height="823" alt="Porsche 911 merah tampak samping di studio gelap" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="wadah">
+      <div class="mulai naik">
+        <div class="mulai-judul">
+          <h2>Mobil Anda apa?</h2>
+          <p>Pilih merek untuk memulai booking</p>
+        </div>
+        <div class="merek" id="mulai-merek"></div>
+      </div>
+    </section>
+
+    <section class="wadah seksi">
+      <div class="seksi-judul">
+        <h2>Atau mulai dari layanannya</h2>
+        <p>Layanan yang dipilih langsung tercentang di form booking.</p>
+      </div>
+      <div>
+        <div class="daftar-layanan" id="mulai-layanan"></div>
+        <div class="konsultasi">
+          <p><b>Belum yakin butuh yang mana?</b> Ceritakan kebutuhannya ke admin, jadwal boleh menyusul.</p>
+          <button class="tautan" type="button" id="mulai-konsultasi">Konsultasi dulu</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pita">
+      <div class="wadah pita-isi">
+        <div>
+          <h2>Sudah pasang PPF di XPAND?</h2>
+          <p>Cek garansinya, lalu booking maintenance tanpa mengisi data mobil lagi.</p>
+        </div>
+        <a class="tombol garis" href="cek-garansi.html">Cek garansi</a>
+      </div>
+    </section>
+  </div>
+
+  <div id="alur" class="alur" hidden>
+    <nav class="wadah langkah" id="langkah" aria-label="Langkah booking"></nav>
+    <form class="wadah dua-kolom" id="form" novalidate>
+      <div class="isian">
+        <section class="tahap" data-tahap="mobil" hidden>
+          <h1 tabindex="-1">Mobilnya apa?</h1>
+          <div class="pilih-mobil">
+            <div class="merek" id="merek" role="group" aria-label="Merek mobil"></div>
+            <div class="pilih-tipe">
+              <p class="ket" id="ket-tipe">Pilih merek untuk melihat tipenya</p>
+              <div id="kolom-tipe" hidden>
+                <h2 id="judul-tipe"></h2>
+                <div class="daftar" id="tipe" role="group" aria-labelledby="judul-tipe"></div>
+              </div>
+              <div class="baris" id="kolom-tulis" hidden>
+                <label for="tulis" id="label-tulis">Tulis tipenya</label>
+                <input id="tulis" type="text" maxlength="60" autocomplete="off">
+              </div>
+              <div class="baris" id="kolom-detail" hidden>
+                <label for="detail">Tahun atau kode mobil <span>(kalau tahu)</span></label>
+                <input id="detail" type="text" maxlength="60" autocomplete="off" placeholder="Misalnya 2021, G20">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tahap" data-tahap="layanan" hidden>
+          <h1 tabindex="-1">Mau dikerjakan apa?</h1>
+          <p class="ket">Boleh pilih lebih dari satu</p>
+          <div class="layanan" id="pilihan-layanan"></div>
+          <div class="area" id="kolom-area" hidden>
+            <p id="judul-area">Bagian mana? <span>(boleh dilewati)</span></p>
+            <div id="area" role="group" aria-labelledby="judul-area"></div>
+          </div>
+          <div class="konsultasi">
+            <p id="ket-konsultasi"></p>
+            <button class="tautan" type="button" id="konsultasi"></button>
+          </div>
+        </section>
+
+        <section class="tahap" data-tahap="jadwal" hidden>
+          <h1 tabindex="-1">Kapan mau datang?</h1>
+          <p class="ket" id="ket-jadwal"></p>
+          <div class="waktu">
+            <div>
+              <h2 id="bulan"></h2>
+              <div class="kalender" id="kalender" role="group" aria-labelledby="bulan"></div>
+            </div>
+            <div>
+              <div id="kolom-cepat">
+                <h2 id="judul-cepat">Slot terdekat</h2>
+                <div class="daftar" id="cepat" role="group" aria-labelledby="judul-cepat"></div>
+              </div>
+              <div id="kolom-jam" hidden>
+                <h2 id="label-jam"></h2>
+                <div class="daftar" id="jam" role="group" aria-labelledby="label-jam"></div>
+              </div>
+            </div>
+          </div>
+          <p class="contoh">Contoh slot, bukan jadwal XPAND yang sebenarnya</p>
+          <button class="tautan" type="button" id="lewati" hidden>Lewati, jadwal menyusul</button>
+        </section>
+
+        <section class="tahap" data-tahap="kirim" hidden>
+          <h1 tabindex="-1">Atas nama siapa?</h1>
+          <label for="nama">Nama</label>
+          <input id="nama" type="text" maxlength="60" autocomplete="name" aria-describedby="pesan-bar">
+          <div class="baris">
+            <label for="catatan">Catatan <span>(boleh kosong)</span></label>
+            <textarea id="catatan" rows="3" maxlength="400" placeholder="Misalnya warna yang diinginkan"></textarea>
+          </div>
+          <div class="pratinjau">
+            <h2>Pesan yang akan dikirim</h2>
+            <p id="pratinjau"></p>
+          </div>
+        </section>
+
+        <section class="tahap" data-tahap="terkirim" hidden>
+          <h1 tabindex="-1">Tekan kirim di WhatsApp</h1>
+          <p class="ket">Pesan booking sudah disiapkan di WhatsApp. Slot belum tercatat sampai pesannya Anda kirim.</p>
+          <ol class="urutan">
+            <li><b>Sekarang: kirim pesannya</b>Isinya sudah lengkap, tidak perlu mengetik apa pun.</li>
+            <li><b>Lalu: admin mengonfirmasi</b>Jadwal, harga, dan lama pengerjaan dibahas di chat yang sama.</li>
+            <li><b>Datang sesuai jadwal</b>Jl. Muara Karang Bar. No.24, Pluit, Jakarta Utara. <a href="https://www.google.com/maps/search/?api=1&amp;query=XPAND+Europoint+Muara+Karang" target="_blank" rel="noopener">Buka peta</a></li>
+          </ol>
+          <div class="aksi">
+            <a class="tombol" id="wa-lagi" href="#terkirim" target="_blank" rel="noopener">Buka WhatsApp lagi</a>
+            <button class="tombol garis" type="button" id="salin">Salin pesan</button>
+          </div>
+          <p class="salah" id="gagal-salin" role="status"></p>
+        </section>
+      </div>
+
+      <aside class="lembar naik" id="lembar" aria-labelledby="judul-lembar">
+        <h2 id="judul-lembar">Rangkuman booking</h2>
+        <dl id="rangkuman"></dl>
+        <p class="lembar-ket">Jadwal pasti setelah dikonfirmasi admin</p>
+      </aside>
+    </form>
+    <div class="bar" id="bar">
+      <div class="wadah bar-isi">
+        <p id="pesan-bar" role="status"></p>
+        <button class="tombol garis" type="button" id="mundur">Kembali</button>
+        <button class="tombol utama" type="button" id="maju"></button>
+        <a class="tombol utama" id="kirim-wa" href="#kirim" target="_blank" rel="noopener">Kirim ke WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="kaki">
+  <div class="wadah kaki-isi">
+    <div>
+      <h2>Workshop</h2>
+      <p>Jl. Muara Karang Bar. No.24, Pluit, Penjaringan, Jakarta Utara 14450</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=XPAND+Europoint+Muara+Karang" target="_blank" rel="noopener">Buka peta</a></p>
+    </div>
+    <div>
+      <h2>Jam buka</h2>
+      <dl class="jam-buka" id="jam-buka"></dl>
+    </div>
+    <div>
+      <h2>Tentang halaman ini</h2>
+      <p>Contoh buatan Raditya, bukan situs resmi. Situs resminya <a href="https://www.xpand-europoint.com" target="_blank" rel="noopener">xpand-europoint.com</a>.</p>
+      <p>Foto mobil oleh <a href="https://unsplash.com/photos/a-red-sports-car-parked-in-a-dark-studio-bZRqT3tvryk" target="_blank" rel="noopener">Moses Malik Roldan</a>, Unsplash.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js" defer></script>
+<script src="bersama.js" defer></script>
+<script src="booking.js" defer></script>
+</body>
+</html>
