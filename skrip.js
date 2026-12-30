@@ -307,8 +307,8 @@ if (/^https?:$/.test(location.protocol)) {
       this.asal = this.letak(L[0].querySelector('.intip .layar')); this.tempat = this.letak(this.kartu);
       const kiri = this.letak(L[2].querySelector('.panggung')).x / this.rem, luar = r.clientWidth / this.rem + 3;
       /* singgahan HP yang mengikut: lembar, x, y, lebar, gambar (urutan di .ikut) */
-      this.singgah = [['xpand-2', kiri + 51.8, 20.6, 14, 0], ['autocars', kiri + 40.4, 12.8, 12.2, 1], ['autocars-3', luar, 14, 13, 1], ['autocars-2', kiri + 69.4, 19.6, 14.4, 2], ['neyra', kiri + 70, 16.4, 15.6, 3], ['neyra-2', luar, 14, 14, 3], ['rsia', luar, 26, 14, 4], ['rsia-2', kiri + 69.8, 20.6, 15.2, 4], ['realtime', luar, 14, 14, 4], ['konten', luar, 10, 14, 4]].map(([id, ...a]) => [this.no[id], ...a])
-        .map(([l, x, y, w, g]) => ({ s: this.kotak[l].diam, x, y: this.kotak[l].a / this.rem + y, w, g }));
+      this.singgah = [['xpand-2', kiri + 51.8, 20.6, 14, 0], ['autocars', kiri + 40.4, 12.8, 12.2, 1], ['autocars-3', luar, 14, 13, 1], ['autocars-2', kiri + 69.7, 19.4, 13.7, 2], ['neyra', kiri + 70.3, 16, 15, 3], ['neyra-2', luar, 14, 14, 3], ['rsia', luar, 26, 14, 4], ['rsia-2', kiri + 70.4, 18, 14, 4], ['realtime', luar, 14, 14, 4], ['konten', luar, 10, 14, 4]].map(([id, ...a]) => [this.no[id], ...a])
+        .map(([l, x, y, w, g]) => ({ s: this.kotak[l].diam, x, y: this.letak(L[l].querySelector('.panggung')).y / this.rem + y, w, g }));
     }
     this.mintaGambar();
   }
@@ -342,7 +342,7 @@ if (/^https?:$/.test(location.protocol)) {
 
     /* Wajah: menggelinding dari sampul ke kepala, lalu lingkarannya mencatat sejauh mana halaman dibaca */
     const w = this.wajah, kc = this.kecil, pw = jepit(s / jarakNama()), px = pw * pw * (3 - 2 * pw), py = pw * pw;
-    const ax = w.x + w.w / 2, bx = rem * (kc ? 2.35 : 2.85), ukuran = rem * (kc ? 2.1 : 2.6);
+    const ax = w.x + w.w / 2, bx = rem * (kc ? 2.35 : 2.85) + (kc ? 0 : Math.max(0, akar.clientWidth / 2 - rem * 45)), ukuran = rem * (kc ? 2.1 : 2.6);
     const muka = this.muka.style;
     muka.width = muka.height = w.w + 'px';
     muka.transform = `translate(${lerp(ax, bx, px) - w.w / 2}px,${lerp(w.y + w.h / 2, this.kepala.offsetHeight / 2, py) - w.h / 2}px) scale(${lerp(1, ukuran / w.w, px)})`;
