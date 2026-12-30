@@ -273,14 +273,14 @@ h2.p,#tentang h2{font-size:2.95rem}
 .jwb>p:first-child{font-size:1.4rem;line-height:1.4;min-height:2.8em}
 .jwb .aksi{margin-top:1.7rem}
 .aksi .tombol{font-size:1.5rem;font-weight:700;letter-spacing:-.015em;line-height:1.2;padding:1.1rem 2.2rem;--b:var(--tinta);--bt:#fff}
-.alamat{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1.4rem;margin-top:1.7rem;font-size:1.15rem}
+.alamat{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1.1rem;margin-top:1.7rem;font-size:1.15rem}
 .alamat a{font-weight:600;text-decoration:none}
 .alamat a:hover,.salin:hover span,.bukti:hover em{text-decoration:underline}
 .medsos{display:flex;gap:.3rem;list-style:none;margin:.5rem 0 0 -.55rem;padding:0}
 .medsos a{display:grid;place-items:center;width:2.4rem;height:2.4rem;color:inherit;transition:transform .2s}
 .medsos a:hover{transform:translateY(-.15rem)}
 .medsos svg{width:1.3rem;height:1.3rem;fill:currentColor}
-.salin{display:inline-flex;align-items:center;gap:.5rem;font:inherit;color:inherit;background:none;border:0;padding:.3rem 0;text-underline-offset:.22em;cursor:pointer}
+.salin{display:inline-flex;align-items:center;gap:.4rem;font:inherit;font-size:.88rem;color:inherit;background:none;border:0;padding:.3rem 0;text-underline-offset:.22em;cursor:pointer}
 .salin svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
 .salin .sdh,.salin.sudah .blm{display:none}
 .salin.sudah .sdh{display:inline}
@@ -454,6 +454,7 @@ h2.p,#tentang h2{font-size:2.95rem}
   .jwb .aksi{margin-top:1rem}
   .aksi .tombol{font-size:1.1rem;padding:.9rem 1.5rem}
   .alamat{font-size:1rem;margin-top:.9rem}
+  .salin{font-size:.84rem;min-height:36px}
   .medsos{gap:0;margin:.3rem 0 0 -11px}
   .medsos a{width:44px;height:44px}
   .medsos svg{width:22px;height:22px}
