@@ -1,3 +1,13 @@
+/* halaman lama yang tersimpan di browser memperbarui dirinya sendiri: versinya dibandingkan dengan yang tayang, lalu dimuat ulang sekali */
+if (/^https?:$/.test(location.protocol)) {
+  const versi = t => (t.match(/name="versi" content="(\w+)"/) || [])[1] || '';
+  fetch(location.href.split('#')[0], { cache: 'no-cache' }).then(r => r.ok ? r.text() : '').then(t => {
+    const baru = versi(t);
+    if (!baru || baru === versi(document.head.innerHTML) || sessionStorage.getItem('versi') === baru) return;
+    sessionStorage.setItem('versi', baru); location.reload();
+  }).catch(() => {});
+}
+
 (() => {
   const akar = document.documentElement, $ = (s, e = document) => [...e.querySelectorAll(s)];
 
