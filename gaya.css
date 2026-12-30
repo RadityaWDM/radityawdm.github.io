@@ -276,12 +276,12 @@ h2.p,#tentang h2{font-size:2.95rem}
 .alamat{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1.4rem;margin-top:1.7rem;font-size:1.15rem}
 .alamat a{font-weight:600;text-decoration:none}
 .alamat a:hover,.salin:hover span,.bukti:hover em{text-decoration:underline}
-.sosial{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem 1.7rem;margin-top:.7rem;font-size:1.15rem}
+.sosial{display:flex;align-items:center;gap:1.6rem;margin-top:.6rem;font-size:1.15rem}
 .sosial b{font-weight:600}
-.sosial ul{display:flex;flex-wrap:wrap;gap:0 1.4rem;list-style:none;margin:0;padding:0}
-.sosial a{display:inline-flex;align-items:center;gap:.45rem;padding:.3rem 0;color:inherit;text-decoration:none;text-underline-offset:.22em}
-.sosial a:hover{text-decoration:underline}
-.sosial svg{width:1.05em;height:1.05em;fill:currentColor}
+.sosial ul{display:flex;gap:.5rem;list-style:none;margin:0;padding:0}
+.sosial a{display:grid;place-items:center;width:2.9rem;height:2.9rem;color:inherit;transition:transform .2s}
+.sosial a:hover{transform:translateY(-.15rem)}
+.sosial svg{width:1.8rem;height:1.8rem;fill:currentColor}
 .salin{display:inline-flex;align-items:center;gap:.5rem;font:inherit;color:inherit;background:none;border:0;padding:.3rem 0;text-underline-offset:.22em;cursor:pointer}
 .salin svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
 .salin .sdh,.salin.sudah .blm{display:none}
@@ -321,7 +321,7 @@ h2.p,#tentang h2{font-size:2.95rem}
   .js .nama-besar span+span{animation-delay:.85s;animation-duration:1.4s}
   @keyframes tulis{to{clip-path:inset(-10% -3% -10% -2%)}}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.intip,.tombol,.jwb,.bukti,.tanda,.pilihan input{transition:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.intip,.tombol,.jwb,.sosial a,.bukti,.tanda,.pilihan input{transition:none}}
 
 /* HP dan tablet kecil */
 /* semua terlihat tanpa menggeser ke samping, satu halaman kira-kira satu layar */
@@ -456,9 +456,10 @@ h2.p,#tentang h2{font-size:2.95rem}
   .jwb .aksi{margin-top:1rem}
   .aksi .tombol{font-size:1.1rem;padding:.9rem 1.5rem}
   .alamat{font-size:1rem;margin-top:.9rem}
-  .sosial{display:block;font-size:.95rem;margin-top:.8rem}
-  .sosial ul{gap:0 1.05rem}
-  .sosial a{gap:.35rem;min-height:44px}
+  .sosial{display:block;font-size:1rem;margin-top:.8rem}
+  .sosial ul{gap:.6rem;margin:.1rem 0 0 -.5rem}
+  .sosial a{width:48px;height:48px}
+  .sosial svg{width:30px;height:30px}
   .bukti{width:min(100%,18rem)}
   .bukti em{font-size:1rem}
   #kontak:not(:has(input:checked:not([value=lain]))) .deret-bukti{display:none}
