@@ -250,7 +250,7 @@ h2.p,#tentang h2{font-size:2.95rem}
 #tentang{--l:#fff4ee;--t:var(--tinta);--c:#d63f00}
 .potret{height:50.625rem;object-fit:cover;object-position:29% 50%;width:100%}
 .riwayat{list-style:none;padding:0}
-.riwayat li{display:grid;grid-template-columns:10.8rem 1fr;gap:1rem;padding:.55rem 0;border-top:1px solid #17120e24;line-height:1.35;font-size:1.03rem}
+.riwayat li{display:grid;grid-template-columns:10.8rem 1fr;gap:1rem;padding:.85rem 0;border-top:1px solid #17120e24;line-height:1.35;font-size:1.03rem}
 .riwayat span{opacity:.7;font-variant-numeric:tabular-nums}
 .riwayat i{display:block;font-style:normal;opacity:.75}
 .kecil h3{font-size:1.15rem;letter-spacing:-.005em;margin-bottom:.45rem}
