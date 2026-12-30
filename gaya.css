@@ -63,8 +63,8 @@ h2.p,#tentang h2{font-size:2.95rem}
 /* 1 XPAND */
 .xpand{--l:#0b0b0d;--t:#f3f3f4;--c:var(--oranye);--b:#d10f18;--bt:#fff;--tepi:#ffffff24}
 /* 2 Autocars */
-.autocars{--l:#17352c;--t:#f6f3ea;--c:#e6c48d;--b:#e6c48d;--bt:#17352c;--tepi:#ffffff1f}
-.autocars.terang{--l:#f1eee5;--t:#17352c;--c:#b0440c;--tepi:#17352c22}
+.autocars{--l:#2c2218;--t:#f8f2e6;--c:#e6c48d;--b:#e6c48d;--bt:#1f1810;--tepi:#ffffff1f}
+.autocars.terang{--l:#f5efe2;--t:#231b12;--c:#9a5a10;--tepi:#231b1222}
 /* 3 Neyra */
 .neyra{--l:#1f5bcf;--t:#fff;--c:#fff;--b:#fff;--bt:#1f5bcf;--tepi:#0b2a6b33}
 .neyra.terang{--l:#fff;--t:#10234b;--c:#1f5bcf;--tepi:#10234b1f}
@@ -73,15 +73,15 @@ h2.p,#tentang h2{font-size:2.95rem}
 .rsia.terang{--l:#e6f2f0;--t:#07272b;--c:#0b7d74;--tepi:#07272b1f}
 
 /* 2b mesin pencari Autocars: kalimat dipecah menjadi syarat */
-.autocars.cari{--l:#e6c48d;--t:#17352c;--c:#17352c;--tepi:#17352c33}
+.autocars.cari{--l:#e6c48d;--t:#1f1810;--c:#1f1810;--tepi:#1f181033}
 .kalimat{display:flex;flex-wrap:wrap;gap:1.2rem 1.6rem}
-.syarat .ketik{display:block;font-size:3.95rem;font-weight:700;letter-spacing:-.035em;line-height:1.15;padding-bottom:.35rem;border-bottom:.3rem solid #17352c;white-space:nowrap}
+.syarat .ketik{display:block;font-size:3.95rem;font-weight:700;letter-spacing:-.035em;line-height:1.15;padding-bottom:.35rem;border-bottom:.3rem solid #1f1810;white-space:nowrap}
 .syarat .arti{display:block;margin-top:.45rem;font-size:1.05rem;line-height:1.35;white-space:nowrap}
 .syarat i{font-style:normal}
 .temu b{display:block;font-size:10.5rem;line-height:.82;letter-spacing:-.05em}
 .temu span{display:block;margin-top:.9rem;font-size:1.05rem;line-height:1.35}
 .coba{list-style:none;padding:0;columns:2;column-gap:4rem}
-.coba li{display:grid;grid-template-columns:minmax(0,1fr) 2.6rem;column-gap:1rem;align-items:baseline;break-inside:avoid;padding:.62rem 0 .66rem;border-top:1px solid #17352c4d;line-height:1.35}
+.coba li{display:grid;grid-template-columns:minmax(0,1fr) 2.6rem;column-gap:1rem;align-items:baseline;break-inside:avoid;padding:.62rem 0 .66rem;border-top:1px solid #1f18104d;line-height:1.35}
 .coba a{font-size:1.2rem;font-weight:600;text-decoration:none}
 .coba a:hover{text-decoration:underline}
 .coba q{quotes:"“" "”"}
