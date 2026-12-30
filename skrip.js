@@ -325,7 +325,7 @@
     const lengkung = (n) => { const p = jepit((n - .05) / .95); return Math.pow(p, 1.4); };
     const masuk = kotak.map((k) => (k.diam - s) / V), keluar = kotak.map((k) => (s - Math.max(k.a, k.a + k.h - V)) / V);
     this.gerakan.forEach((g) => {
-      const e = this.kecil ? (g.a - s - V * .6) / (V * .48) : masuk[g.l], u = this.kecil ? (s + V * .1 - g.a - (g.l ? g.h : 0)) / (V * .4) : keluar[g.l];
+      const uj = this.kecil ? Math.min(.9, Math.max(0, (g.a - this.maks - V * .6) / (V * .48))) : 0, e = this.kecil ? ((g.a - s - V * .6) / (V * .48) - uj) / (1 - uj) : masuk[g.l], u = this.kecil ? (s + V * .1 - g.a - (g.l ? g.h : 0)) / (V * .4) : keluar[g.l];
       const p = g.m ? lengkung(e) : 0, q = g.k ? lengkung(u) : 0;
       this.pakai(g.el, p ? g.m : g.k, p || q, kuat, (p || q) > 0 && e < 1.1 && u < 1.1);
     });
